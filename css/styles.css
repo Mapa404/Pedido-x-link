@@ -134,7 +134,8 @@ a:hover { color: var(--tinta); }
 .plan ul { margin: 24px 0 0; padding: 0 0 0 20px; display: grid; gap: 8px; flex: 1; font-size: 16.5px; }
 .plan .btn { margin-top: 28px; }
 .plan__badge { position: absolute; top: -14px; right: 28px; background: var(--mostaza); color: var(--tinta); font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: var(--pill); }
-.extras { margin-top: 28px; color: var(--tinta-2); font-size: 16px; }
+.nota { margin-top: 28px; max-width: 760px; color: var(--tinta-2); font-size: 15px; line-height: 1.55; }
+.extras { margin-top: 16px; color: var(--tinta-2); font-size: 16px; }
 .extras b { color: var(--tinta); }
 
 .caso { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; }

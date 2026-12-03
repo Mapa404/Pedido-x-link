@@ -125,8 +125,8 @@ window.TEXTOS = {
     "plan2.2": "Prices and estimated total on the site",
     "plan2.3": "Price updates by email",
     "plan2.4": "Review before publishing",
-    "plan2.5": "Hosting and maintenance included in the subscription",
     "plan2.cta": "I want the plan with prices",
+    "nota.mail": "How prices are updated: change the prices in your Excel sheet and email it to the address we give you. You'll get a reply with what changed and a link to see the site with the new prices. If everything looks right, tap \"Publish\"; until then, the site stays the same. To raise everything by the same amount, just enter the percentage in the sheet.",
     "extras.t": "Extras, quoted separately:",
     "extras.d": "new menu items, structural changes, a second location.",
 
