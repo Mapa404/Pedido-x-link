@@ -1,4 +1,4 @@
-/* Pedilink · idioma y animaciones. JavaScript sin dependencias. */
+/* Pedido x link · idioma y animaciones. JavaScript sin dependencias. */
 {
   const T = window.TEXTOS;
   const $$ = (s) => Array.from(document.querySelectorAll(s));

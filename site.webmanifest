@@ -1,7 +1,7 @@
 {
-  "name": "Pedilink",
-  "short_name": "Pedilink",
-  "description": "Pedí por link, recibilo por WhatsApp.",
+  "name": "Pedido x link",
+  "short_name": "Pedido x link",
+  "description": "Tus clientes piden por link, a vos te llega listo por WhatsApp.",
   "lang": "es-AR",
   "start_url": "/",
   "scope": "/",

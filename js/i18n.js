@@ -3,12 +3,12 @@
 window.TEXTOS = {
   meta: {
     es: {
-      title: "Pedilink · Pedí por link, recibilo armado por WhatsApp",
-      desc: "Pedí por link: tus clientes arman el pedido con tu carta y te llega ordenado por WhatsApp. Para pizzerías, heladerías y locales de comida, sin comisiones."
+      title: "Pedido x link · Pedidos listos por WhatsApp para tu local",
+      desc: "Tus clientes piden por link con tu carta y a vos te llega el pedido listo por WhatsApp. Para pizzerías, heladerías y locales de comida, sin comisiones."
     },
     en: {
-      title: "Pedilink · Order by link, get it ready on WhatsApp",
-      desc: "Order by link: customers build their order from your menu and it reaches you on WhatsApp, neatly organized. For pizzerias, ice cream shops and food spots."
+      title: "Pedido x link · Ready-made WhatsApp orders for your shop",
+      desc: "Customers order by link from your menu and you get the order ready on WhatsApp. For pizzerias, ice cream shops and food spots, commission-free."
     }
   },
   // Palabras que rotan en la etiqueta de la portada
@@ -34,7 +34,7 @@ window.TEXTOS = {
     "hero.demo": "Try the live demo",
     "hero.planes": "See plans",
     "hero.chat": "Sample chat: a customer asks to order, the shop sends the link and the order arrives ready, with a large three-flavor pizza, a small half-and-half pizza, six empanadas and a soda",
-    "marca.aria": "Pedilink, home",
+    "marca.aria": "Pedido x link, home",
     "chat.local": "Your shop",
     "chat.estado": "online",
     "chat.hola": "Hi, can I place an order?",
@@ -163,7 +163,7 @@ window.TEXTOS = {
     "faq.6.q": "How long does it take?",
     "faq.6.a": "It depends on the size of your menu. I'll give you the timeline along with the quote.",
 
-    "pie.desc": "order by link, get it on WhatsApp",
+    "pie.desc": "orders reach you ready on WhatsApp",
     "pie.firma": "Designed by"
   }
 };
