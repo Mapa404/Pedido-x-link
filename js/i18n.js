@@ -141,7 +141,7 @@ window.TEXTOS = {
     "faq.2.q": "Do I need WhatsApp Business?",
     "faq.2.a": "It works with any WhatsApp. With WhatsApp Business you can set up the automatic welcome message with the link to your menu, and I'll leave the text ready for you.",
     "faq.3.q": "Is there a commission per order?",
-    "faq.3.a": "No. You pay for setup once and, if you choose the plan with prices, a small subscription that covers hosting and email updates.",
+    "faq.3.a": "No. You pay for setup once and, if you choose the plan with prices, a small subscription that covers price updates by email. You provide the hosting; if you don't have any, it's quoted separately.",
     "faq.4.q": "What if I change my menu?",
     "faq.4.a": "You update prices yourself with the plan with prices. Adding new dishes or changing the structure is quoted separately.",
     "faq.5.q": "Where is it published?",
