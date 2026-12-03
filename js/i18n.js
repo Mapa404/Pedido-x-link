@@ -154,10 +154,6 @@ window.TEXTOS = {
     "faq.6.q": "How long does it take?",
     "faq.6.a": "It depends on the size of your menu. I'll give you the timeline along with the quote.",
 
-    "cta.t": "Want your customers to order like this?",
-    "cta.d": "Tell me what you sell and I'll send you a quote based on your menu.",
-    "cta.btn": "Get a quote",
-
     "pie.desc": "order by link, get it on WhatsApp",
     "pie.firma": "Designed by"
   }
