@@ -3,12 +3,12 @@
 window.TEXTOS = {
   meta: {
     es: {
-      title: "Pedilink · Pedí por link, recibilo por WhatsApp",
-      desc: "Pedí por link: tus clientes arman el pedido en una web con tu carta y te llega ordenado por WhatsApp. Para pizzerías, heladerías y todo local de comida, sin comisiones."
+      title: "Pedilink · Pedí por link, recibilo armado por WhatsApp",
+      desc: "Pedí por link: tus clientes arman el pedido con tu carta y te llega ordenado por WhatsApp. Para pizzerías, heladerías y locales de comida, sin comisiones."
     },
     en: {
-      title: "Pedilink · Order by link, get it on WhatsApp",
-      desc: "Order by link: customers build their order on a site with your menu and it reaches you on WhatsApp, neatly organized. For pizzerias, ice cream shops and any food business, commission-free."
+      title: "Pedilink · Order by link, get it ready on WhatsApp",
+      desc: "Order by link: customers build their order from your menu and it reaches you on WhatsApp, neatly organized. For pizzerias, ice cream shops and food spots."
     }
   },
   // Palabras que rotan en la etiqueta de la portada

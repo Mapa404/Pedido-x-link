@@ -202,3 +202,9 @@ a:hover { color: var(--tinta); }
   @keyframes sale { to { opacity: 0; transform: translateY(-60%); } }
   @keyframes entra { from { opacity: 0; transform: translateY(60%); } }
 }
+
+/* Pantallas muy angostas: que la sombra del chat no se corte */
+@media (max-width: 400px) {
+  .chat-zona { padding-right: 8px; }
+  .chat { box-shadow: 6px 6px 0 var(--tinta); }
+}
