@@ -39,7 +39,7 @@ a:hover { color: var(--tinta); }
 .top { padding: 16px var(--pad); border-bottom: 1px solid var(--linea); background: #fff; }
 .top__nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 .marca { display: inline-flex; align-items: baseline; color: var(--tinta); text-decoration: none; font-weight: 900; font-size: 26px; letter-spacing: -0.03em; padding: 4px 0; }
-.marca__x { color: var(--lima); font-size: 1.22em; line-height: 1; margin: 0 5px 0 1px; text-shadow: 2px 2px 0 var(--tinta); }
+.marca__x { align-self: center; display: inline-grid; place-items: center; width: 1.1em; height: 1.1em; margin: 0 5px; border-radius: 8px; background: var(--lima); color: var(--tinta); font-size: 0.85em; line-height: 1; }
 .marca__link { color: var(--azul); text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 5px; text-decoration-color: var(--azul); }
 .marca:hover .marca__link { text-decoration-color: var(--lima); }
 .top__links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; }
