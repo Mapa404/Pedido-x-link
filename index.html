@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedí Directo · Pedidos por WhatsApp para locales de comida</title>
+  <meta name="description" content="Tus clientes arman el pedido en una web con tu carta y te llega ordenado por WhatsApp. Para pizzerías, heladerías y todo local de comida, sin comisiones.">
+  <meta name="author" content="Mapa Bianchi">
+  <meta name="theme-color" content="#C7361A">
+  <link rel="canonical" href="https://pedi-directo.vercel.app/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pedí Directo">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Pedí Directo · Pedidos por WhatsApp para locales de comida">
+  <meta property="og:description" content="Tus clientes arman el pedido con tu carta y te llega listo por WhatsApp. Sin audios, sin idas y vueltas, sin comisiones.">
+  <meta property="og:url" content="https://pedi-directo.vercel.app/">
+  <meta property="og:image" content="https://pedi-directo.vercel.app/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pedí Directo: una comanda con el pedido ordenado y el texto Tus clientes arman el pedido, a vos te llega listo por WhatsApp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pedí Directo · Pedidos por WhatsApp para locales de comida">
+  <meta name="twitter:description" content="Tus clientes arman el pedido con tu carta y te llega listo por WhatsApp. Sin comisiones.">
+  <meta name="twitter:image" content="https://pedi-directo.vercel.app/img/og-image.png">
+
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Pedí Directo",
+        "url": "https://pedi-directo.vercel.app/",
+        "inLanguage": ["es-AR", "en"],
+        "creator": { "@id": "https://mapabianchi.online/#mapa" }
+      },
+      {
+        "@type": "Service",
+        "name": "Pedí Directo",
+        "serviceType": "Web de pedidos por WhatsApp para locales de comida",
+        "areaServed": "AR",
+        "provider": { "@id": "https://mapabianchi.online/#mapa" },
+        "offers": [
+          { "@type": "Offer", "name": "Sin precios", "price": "150", "priceCurrency": "USD", "description": "Pago único de instalación" },
+          { "@type": "Offer", "name": "Con precios", "price": "350", "priceCurrency": "USD", "description": "Instalación más abono mensual desde USD 10" }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mapabianchi.online/#mapa",
+        "name": "Mapa Bianchi",
+        "url": "https://mapabianchi.online",
+        "jobTitle": "Diseñadora UX/UI y desarrolladora web"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="top">
+    <nav class="top__nav wrap" aria-label="Principal" data-i18n-aria="nav.aria">
+      <a class="marca" href="#inicio">
+        <span class="marca__icono" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 7h14l-1.5 10.5a2 2 0 0 1-2 1.5h-7a2 2 0 0 1-2-1.5L5 7Z M9 7V5.5a3 3 0 0 1 6 0V7" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+        </span>
+        Pedí Directo
+      </a>
+      <div class="top__links">
+        <a class="solo-ancho" href="#como" data-i18n="nav.como">Cómo funciona</a>
+        <a class="solo-ancho" href="#incluye" data-i18n="nav.incluye">Qué incluye</a>
+        <a class="solo-ancho" href="#planes" data-i18n="nav.planes">Planes</a>
+        <div class="idioma" role="group" aria-label="Idioma" data-i18n-aria="lang.group">
+          <button type="button" data-lang="es" aria-pressed="true" aria-label="Ver en español" data-i18n-aria="lang.es"><span aria-hidden="true">ES</span></button>
+          <button type="button" data-lang="en" aria-pressed="false" aria-label="Ver en inglés" data-i18n-aria="lang.en"><span aria-hidden="true">EN</span></button>
+        </div>
+        <a class="btn btn--rojo btn--chico" href="#contacto" data-i18n="nav.cta">Quiero el mío</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Portada -->
+    <section id="inicio" class="hero band--crema" aria-labelledby="t-hero">
+      <div class="wrap hero__grid">
+        <div class="hero__txt">
+          <p class="etiqueta">
+            <span class="sr-only" data-i18n="hero.etiqueta">Pedidos por WhatsApp para locales de comida</span>
+            <span aria-hidden="true"><span data-i18n="hero.etiqueta.pre">Pedidos por WhatsApp para</span> <span class="rota"><span class="rota__palabra" id="rota">locales de comida</span></span></span>
+          </p>
+          <h1 id="t-hero" data-i18n-html="hero.titulo">Tus clientes arman el pedido. <em>A vos te llega listo</em> por WhatsApp.</h1>
+          <p class="hero__bajada" data-i18n="hero.bajada">Una web con tu carta y tu marca donde eligen todo, desde la pizza mitad y mitad hasta el kilo de helado con cuatro sabores, y te mandan el pedido ordenado. Sin audios, sin idas y vueltas, sin comisiones por pedido.</p>
+          <div class="btns">
+            <a class="btn btn--rojo" href="https://order-to-whatsapp.vercel.app" target="_blank" rel="noopener" data-i18n="hero.demo">Probar la demo en vivo</a>
+            <a class="btn btn--borde" href="#planes" data-i18n="hero.planes">Ver planes</a>
+          </div>
+        </div>
+
+        <div class="comanda-zona">
+          <div class="disco disco--rojo" aria-hidden="true"></div>
+          <div class="disco disco--mostaza" aria-hidden="true"></div>
+          <div class="comanda-giro">
+            <div class="comanda-corte">
+              <figure class="comanda" role="img" aria-label="Ejemplo de pedido: una pizza gigante de tres gustos, una chica mitad y mitad, seis empanadas y una gaseosa, con dirección y forma de pago" data-i18n-aria="hero.comanda">
+                <div class="comanda__c comanda__t" data-i18n="c.nuevo">NUEVO PEDIDO</div>
+                <div class="comanda__c comanda__gris">N.º 4821 · 21:14 h</div>
+                <hr>
+                <div class="comanda__cat" data-i18n="c.pizzas">PIZZAS</div>
+                <div data-i18n="c.p1">1 × Gigante 3 gustos</div>
+                <div class="comanda__sub" data-i18n-html="c.p1d">½ Muzza · ¼ Jamón<br>¼ Fugazzeta</div>
+                <div data-i18n="c.p2">1 × Chica mitad y mitad</div>
+                <div class="comanda__cat" data-i18n="c.empanadas">EMPANADAS</div>
+                <div data-i18n="c.e1">6 × Carne suave</div>
+                <div class="comanda__cat" data-i18n="c.bebidas">BEBIDAS</div>
+                <div>1 × Coca-Cola 1,5 L</div>
+                <hr>
+                <div>DELIVERY · Cabildo 1234, 3.º B</div>
+                <div data-i18n="c.pago">PAGO · Efectivo</div>
+                <div class="sello" data-i18n="c.sello">LISTO PARA COCINA</div>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problema -->
+    <section class="band" aria-labelledby="t-problema">
+      <div class="wrap">
+        <h2 id="t-problema" class="h2--problema revelar" data-i18n="prob.titulo">Tomar pedidos por chat es lento: preguntas sueltas, audios, gustos que no quedan claros y direcciones incompletas.</h2>
+        <ul class="grilla">
+          <li class="tarjeta revelar" style="--i:0"><h3 data-i18n="prob.1.t">Menos idas y vueltas</h3><p data-i18n="prob.1.d">El cliente elige con la carta a la vista. Llega una sola vez, con todo.</p></li>
+          <li class="tarjeta revelar" style="--i:1"><h3 data-i18n="prob.2.t">Menos errores</h3><p data-i18n="prob.2.d">Gustos, tamaños, aclaraciones y dirección completa, en el mismo formato siempre.</p></li>
+          <li class="tarjeta revelar" style="--i:2"><h3 data-i18n="prob.3.t">Sin comisiones</h3><p data-i18n="prob.3.d">El pedido es tuyo y el cliente también. No hay intermediarios cobrando por cada venta.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Rubros -->
+    <section class="band" style="padding-top: 0" aria-labelledby="t-rubros">
+      <div class="wrap">
+        <h2 id="t-rubros" class="h2 revelar" data-i18n="rub.titulo">Para todo lo que se pide de comer</h2>
+        <p class="bajada revelar" data-i18n="rub.bajada">Cada rubro tiene su forma de pedir. La web se arma con la tuya, para que el cliente elija como te lo pediría en el mostrador.</p>
+        <ul class="grilla">
+          <li class="tarjeta revelar" style="--i:0"><h3 data-i18n="rub.1.t">Pizzerías</h3><p data-i18n="rub.1.d">Gigante o chica, entera, mitad y mitad o por cuartos.</p></li>
+          <li class="tarjeta revelar" style="--i:1"><h3 data-i18n="rub.2.t">Heladerías</h3><p data-i18n="rub.2.d">¼, ½ o 1 kilo con hasta 4 sabores, cucuruchos y salsas.</p></li>
+          <li class="tarjeta revelar" style="--i:2"><h3 data-i18n="rub.3.t">Hamburgueserías</h3><p data-i18n="rub.3.d">Simple, doble o triple, con extras y combo con papas.</p></li>
+          <li class="tarjeta revelar" style="--i:3"><h3 data-i18n="rub.4.t">Sushi</h3><p data-i18n="rub.4.d">Combinados por piezas, rolls a elección y salsas aparte.</p></li>
+          <li class="tarjeta revelar" style="--i:0"><h3 data-i18n="rub.5.t">Rotiserías</h3><p data-i18n="rub.5.d">Pollo entero o medio, guarniciones y menú del día.</p></li>
+          <li class="tarjeta revelar" style="--i:1"><h3 data-i18n="rub.6.t">Empanadas</h3><p data-i18n="rub.6.d">Por unidad o por docena, con los gustos que elijan.</p></li>
+          <li class="tarjeta revelar" style="--i:2"><h3 data-i18n="rub.7.t">Parrillas</h3><p data-i18n="rub.7.d">Cortes por porción, punto de cocción y achuras.</p></li>
+          <li class="tarjeta revelar" style="--i:3"><h3 data-i18n="rub.8.t">Cafeterías y panaderías</h3><p data-i18n="rub.8.d">Desayunos, meriendas, tortas enteras o por porción.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section id="como" class="band band--tomate" aria-labelledby="t-como">
+      <div class="wrap">
+        <h2 id="t-como" class="h2 revelar" data-i18n="como.titulo">Cómo funciona</h2>
+        <ol class="pasos">
+          <li class="paso revelar" style="--i:0"><span class="paso__n" aria-hidden="true">1</span><h3 data-i18n="como.1.t">Te escriben por WhatsApp</h3><p data-i18n="como.1.d">Les llega solo un mensaje de bienvenida con el link a tu carta.</p></li>
+          <li class="paso revelar" style="--i:1"><span class="paso__n" aria-hidden="true">2</span><h3 data-i18n="como.2.t">Arman el pedido</h3><p data-i18n="como.2.d">Gustos, sabores, tamaños, combos y bebidas, con tu carta a la vista. Cargan su dirección y forma de pago.</p></li>
+          <li class="paso revelar" style="--i:2"><span class="paso__n" aria-hidden="true">3</span><h3 data-i18n="como.3.t">Te llega listo</h3><p data-i18n="como.3.d">El pedido entra a tu WhatsApp ordenado. Vos confirmás precio y demora.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Qué incluye -->
+    <section id="incluye" class="band" aria-labelledby="t-incluye">
+      <div class="wrap">
+        <h2 id="t-incluye" class="h2 revelar" data-i18n="inc.titulo">Qué incluye</h2>
+        <p class="bajada revelar" data-i18n="inc.bajada">Hecha a medida con tu carta, tus colores y tu logo. Pensada primero para el celular, que es desde donde pide tu cliente.</p>
+        <ul class="grilla">
+          <li class="tarjeta tarjeta--borde revelar" style="--i:0"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.1.t">Tu carta completa</h3><p data-i18n="inc.1.d">Categorías, buscador y descripciones de cada plato.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:1"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.2.t">Productos armables</h3><p data-i18n="inc.2.d">Pizza por gustos, helado por sabores, burger con extras, combos con opciones.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:2"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.3.t">Promos y combos</h3><p data-i18n="inc.3.d">Con lo que el cliente tenga que elegir: gustos, piezas, guarnición o bebida.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:3"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.4.t">Bebidas y postres sugeridos</h3><p data-i18n="inc.4.d">Antes de enviar, una fila de sugerencias que suma ticket.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:0"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.5.t">Entrega o retiro</h3><p data-i18n="inc.5.d">Nombre, teléfono, dirección y forma de pago, guardados para la próxima.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:1"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.6.t">Horarios de atención</h3><p data-i18n="inc.6.d">Muestra si estás abierto y cuándo abrís.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:2"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.7.t">Español e inglés</h3><p data-i18n="inc.7.d">Para turistas, con el pedido siempre en español para vos.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:3"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.8.t">Accesible y liviana</h3><p data-i18n="inc.8.d">Carga rápido en cualquier celular y se usa con teclado o lector de pantalla.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Precios por mail -->
+    <section class="band" style="padding-top: 0" aria-labelledby="t-mail">
+      <div class="wrap mail revelar">
+        <div class="mail__txt">
+          <p class="etiqueta" data-i18n="mail.eti">Plan con precios</p>
+          <h2 id="t-mail" class="h2 h2--md" data-i18n="mail.titulo">¿Subieron los precios? Mandás un mail y listo.</h2>
+          <p data-i18n="mail.texto">Actualizás tu planilla de precios, la mandás por mail y te llega un resumen con los cambios y un link para revisar. Hasta que no tocás "Publicar", la web no cambia. Para aumentos parejos alcanza con poner un porcentaje.</p>
+        </div>
+        <ol class="mail__pasos">
+          <li><span aria-hidden="true">1</span><b data-i18n="mail.1" style="font-weight:400">Cambiás los precios en el Excel</b></li>
+          <li><span aria-hidden="true">2</span><b data-i18n="mail.2" style="font-weight:400">Lo mandás adjunto por mail</b></li>
+          <li><span aria-hidden="true">3</span><b data-i18n="mail.3" style="font-weight:400">Revisás el resumen y publicás</b></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Planes -->
+    <section id="planes" class="band band--crema" aria-labelledby="t-planes">
+      <div class="wrap">
+        <h2 id="t-planes" class="h2 revelar" data-i18n="planes.titulo">Planes</h2>
+        <p class="bajada revelar" data-i18n="planes.bajada">Pago único de instalación. Sin comisiones por pedido.</p>
+        <div class="planes">
+          <article class="plan revelar" style="--i:0" aria-labelledby="t-plan1">
+            <h3 id="t-plan1" data-i18n="plan1.t">Sin precios</h3>
+            <p class="plan__desc" data-i18n="plan1.d">El cliente arma el pedido y vos le confirmás el precio por WhatsApp.</p>
+            <p class="plan__precio"><small data-i18n="desde">Desde</small> <strong>USD 150</strong></p>
+            <p class="plan__nota" data-i18n="plan1.nota">Pago único de instalación</p>
+            <ul>
+              <li data-i18n="plan1.1">Diseño con tu marca</li>
+              <li data-i18n="plan1.2">Carga de toda tu carta</li>
+              <li data-i18n="plan1.3">Pedido ordenado en tu WhatsApp</li>
+              <li data-i18n="plan1.4">Texto del mensaje automático de bienvenida</li>
+            </ul>
+            <a class="btn btn--borde" href="#contacto" data-i18n="plan1.cta">Quiero el plan sin precios</a>
+          </article>
+          <article class="plan plan--destacado revelar" style="--i:1" aria-labelledby="t-plan2">
+            <span class="plan__badge" data-i18n="plan2.badge">El más completo</span>
+            <h3 id="t-plan2" data-i18n="plan2.t">Con precios</h3>
+            <p class="plan__desc" data-i18n="plan2.d">El cliente ve los precios y el total antes de enviar.</p>
+            <p class="plan__precio"><small data-i18n="desde">Desde</small> <strong>USD 350</strong></p>
+            <p class="plan__nota" data-i18n="plan2.nota">Instalación + abono desde USD 10 por mes</p>
+            <ul>
+              <li data-i18n="plan2.1">Todo lo del plan sin precios</li>
+              <li data-i18n="plan2.2">Precios y total estimado en la web</li>
+              <li data-i18n="plan2.3">Actualización de precios por mail</li>
+              <li data-i18n="plan2.4">Revisión antes de publicar</li>
+              <li data-i18n="plan2.5">Servidor y mantenimiento incluidos en el abono</li>
+            </ul>
+            <a class="btn btn--negro" href="#contacto" data-i18n="plan2.cta">Quiero el plan con precios</a>
+          </article>
+        </div>
+        <p class="extras revelar"><b data-i18n="extras.t">Extras, a cotizar:</b> <span data-i18n="extras.d">productos nuevos en la carta, cambios de estructura, segunda sucursal.</span></p>
+      </div>
+    </section>
+
+    <!-- Caso -->
+    <section class="band" style="padding-bottom: 0" aria-labelledby="t-caso">
+      <div class="wrap caso revelar">
+        <div>
+          <p class="caso__eti" data-i18n="caso.eti">Primer cliente</p>
+          <h2 id="t-caso" class="h2 h2--md" data-i18n="caso.t">Pizzería</h2>
+          <p data-i18n="caso.d">Carta completa con pizzas de hasta 4 gustos, promos de mediodía y noche, bebidas por tamaño y versión en inglés.</p>
+        </div>
+        <a class="btn btn--rojo" href="https://order-to-whatsapp.vercel.app" target="_blank" rel="noopener" data-i18n="caso.cta">Ver la web en vivo</a>
+      </div>
+    </section>
+
+    <!-- Preguntas -->
+    <section class="band" aria-labelledby="t-faq">
+      <div class="faq">
+        <h2 id="t-faq" class="h2 h2--md revelar" data-i18n="faq.titulo">Preguntas frecuentes</h2>
+        <details class="revelar"><summary><span data-i18n="faq.1.q">¿Sirve para mi rubro?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.1.a">Sirve para cualquier local que tome pedidos de comida: la carta se arma con tus productos y con las opciones que tu cliente tiene que elegir.</p></details>
+        <details class="revelar"><summary><span data-i18n="faq.2.q">¿Necesito WhatsApp Business?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.2.a">Funciona con cualquier WhatsApp. Con WhatsApp Business podés configurar el mensaje automático de bienvenida con el link a tu carta, y te dejo el texto listo.</p></details>
+        <details class="revelar"><summary><span data-i18n="faq.3.q">¿Cobran comisión por pedido?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.3.a">No. Pagás la instalación una vez y, si elegís el plan con precios, un abono chico que cubre el servidor y la actualización por mail.</p></details>
+        <details class="revelar"><summary><span data-i18n="faq.4.q">¿Qué pasa si cambio la carta?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.4.a">Los precios los actualizás vos con el plan con precios. Sumar platos nuevos o cambiar la estructura se cotiza aparte.</p></details>
+        <details class="revelar"><summary><span data-i18n="faq.5.q">¿Dónde queda publicada?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.5.a">En tu propio dominio o en un subdominio, por ejemplo tulocal.com.ar/pedidos.</p></details>
+        <details class="revelar"><summary><span data-i18n="faq.6.q">¿Cuánto tarda en estar lista?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.6.a">Depende del tamaño de tu carta. Te paso el plazo junto con el presupuesto.</p></details>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="band" style="padding-top: 0" aria-labelledby="t-contacto">
+      <div class="wrap cta revelar">
+        <div>
+          <h2 id="t-contacto" data-i18n="cta.t">¿Querés que tus clientes te pidan así?</h2>
+          <p data-i18n="cta.d">Contame qué vendés y te paso un presupuesto con tu carta.</p>
+        </div>
+        <a class="btn btn--negro" href="https://mapabianchi.online" target="_blank" rel="noopener" data-i18n="cta.btn">Pedir presupuesto</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="wrap">
+      <span><b>Pedí Directo</b> · <span data-i18n="pie.desc">pedidos por WhatsApp para locales de comida</span></span>
+      <span><span data-i18n="pie.firma">Diseñado por</span> <a href="https://mapabianchi.online" target="_blank" rel="noopener">Mapa Bianchi</a></span>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
