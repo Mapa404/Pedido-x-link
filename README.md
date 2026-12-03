@@ -8,7 +8,7 @@ HTML, CSS y JavaScript sin dependencias ni compilación.
 - `js/main.js`: selector ES | EN y animaciones.
 - `css/styles.css`: estilos y animaciones. Todas se apagan si el visitante pidió menos movimiento.
 
-URL usada en canonical, Open Graph, sitemap y JSON-LD: `https://pedilink.vercel.app/`.
+URL usada en canonical, Open Graph, sitemap y JSON-LD: `https://pediporlink.vercel.app/`.
 Si se publica en otro dominio, hay que reemplazarla en `index.html`, `robots.txt` y `sitemap.xml`.
 
 Diseñado por [Mapa Bianchi](https://mapabianchi.online)
