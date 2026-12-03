@@ -61,6 +61,8 @@ a:hover { color: var(--tinta); }
 .btn--borde { border: 2px solid var(--tinta); color: var(--tinta); }
 .btn--borde:hover { background: var(--tinta); color: #fff; }
 .btn--negro { background: var(--tinta); color: #fff; }
+.btn--lima { background: var(--lima); color: var(--tinta); }
+.btn--lima:hover { background: #fff; color: var(--tinta); }
 .btn--negro:hover { background: #000; color: #fff; }
 .btns { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
 
@@ -124,12 +126,15 @@ a:hover { color: var(--tinta); }
 .mail__pasos li { display: flex; gap: 14px; align-items: center; background: #1C2647; border-radius: 16px; padding: 16px 18px; }
 .mail__pasos span { flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--azul); color: #fff; font-weight: 800; display: grid; place-items: center; }
 
-.planes { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px; align-items: stretch; }
+.planes { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 20px; align-items: stretch; }
 .plan { background: #fff; border-radius: 26px; padding: 34px; display: flex; flex-direction: column; position: relative; transition: transform .2s ease, box-shadow .2s ease; }
 .plan--destacado { background: var(--azul); color: #fff; }
 .plan h3 { font-size: 24px; font-weight: 800; }
 .plan__desc { margin-top: 6px; font-size: 16px; color: var(--tinta-2); }
 .plan--destacado .plan__desc, .plan--destacado .plan__nota { color: #fff; }
+.plan--panel { background: var(--tinta); color: #fff; }
+.plan--panel .plan__desc, .plan--panel .plan__nota { color: #C9D1EA; }
+.plan--panel .plan__precio strong { font-size: 40px; }
 .plan__precio { margin-top: 24px; line-height: 1; }
 .plan__precio small { font-size: 16px; }
 .plan__precio strong { font-weight: 900; font-size: 50px; letter-spacing: -0.03em; white-space: nowrap; }
