@@ -1,4 +1,4 @@
-/* Pedí Directo · idioma y animaciones. JavaScript sin dependencias. */
+/* Pedilink · idioma y animaciones. JavaScript sin dependencias. */
 {
   const T = window.TEXTOS;
   const $$ = (s) => Array.from(document.querySelectorAll(s));
@@ -14,7 +14,7 @@
   $$("[data-i18n-aria]").forEach((el) => { es[el.dataset.i18nAria] = el.getAttribute("aria-label"); });
   const dic = { es, en: T.en };
 
-  let idioma = leer("pd-idioma") || ((navigator.language || "es").toLowerCase().startsWith("en") ? "en" : "es");
+  let idioma = leer("pl-idioma") || ((navigator.language || "es").toLowerCase().startsWith("en") ? "en" : "es");
 
   function aplicar(lg) {
     idioma = lg;
@@ -32,7 +32,7 @@
   }
   $$("[data-lang]").forEach((b) => b.addEventListener("click", () => {
     if (b.dataset.lang === idioma) return;
-    guardar("pd-idioma", b.dataset.lang);
+    guardar("pl-idioma", b.dataset.lang);
     aplicar(b.dataset.lang);
   }));
 

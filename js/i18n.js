@@ -3,12 +3,12 @@
 window.TEXTOS = {
   meta: {
     es: {
-      title: "Pedí Directo · Pedidos por WhatsApp para locales de comida",
-      desc: "Tus clientes arman el pedido en una web con tu carta y te llega ordenado por WhatsApp. Para pizzerías, heladerías y todo local de comida, sin comisiones."
+      title: "Pedilink · Pedí por link, recibilo por WhatsApp",
+      desc: "Pedí por link: tus clientes arman el pedido en una web con tu carta y te llega ordenado por WhatsApp. Para pizzerías, heladerías y todo local de comida, sin comisiones."
     },
     en: {
-      title: "Pedí Directo · WhatsApp ordering for food businesses",
-      desc: "Customers build their order on a site with your menu and it reaches you on WhatsApp, neatly organized. For pizzerias, ice cream shops and any food business, commission-free."
+      title: "Pedilink · Order by link, get it on WhatsApp",
+      desc: "Order by link: customers build their order on a site with your menu and it reaches you on WhatsApp, neatly organized. For pizzerias, ice cream shops and any food business, commission-free."
     }
   },
   // Palabras que rotan en la etiqueta de la portada
@@ -33,7 +33,12 @@ window.TEXTOS = {
     "hero.bajada": "A site with your menu and your brand where they pick everything, from a half-and-half pizza to a kilo of ice cream in four flavors, and send you a tidy order. No voice notes, no back and forth, no commission per order.",
     "hero.demo": "Try the live demo",
     "hero.planes": "See plans",
-    "hero.comanda": "Sample order: a large three-flavor pizza, a small half-and-half pizza, six empanadas and a soda, with address and payment method",
+    "hero.chat": "Sample chat: a customer asks to order, the shop sends the link and the order arrives ready, with a large three-flavor pizza, a small half-and-half pizza, six empanadas and a soda",
+    "marca.aria": "Pedilink, home",
+    "chat.local": "Your shop",
+    "chat.estado": "online",
+    "chat.hola": "Hi, can I place an order?",
+    "chat.link": "Hi, Sofi! Here's the link to build it:",
     "c.nuevo": "NEW ORDER",
     "c.pizzas": "PIZZAS",
     "c.p1": "1 × Large, 3 flavors",
@@ -153,7 +158,7 @@ window.TEXTOS = {
     "cta.d": "Tell me what you sell and I'll send you a quote based on your menu.",
     "cta.btn": "Get a quote",
 
-    "pie.desc": "WhatsApp ordering for food businesses",
+    "pie.desc": "order by link, get it on WhatsApp",
     "pie.firma": "Designed by"
   }
 };

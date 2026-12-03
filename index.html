@@ -3,27 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pedí Directo · Pedidos por WhatsApp para locales de comida</title>
-  <meta name="description" content="Tus clientes arman el pedido en una web con tu carta y te llega ordenado por WhatsApp. Para pizzerías, heladerías y todo local de comida, sin comisiones.">
+  <title>Pedilink · Pedí por link, recibilo por WhatsApp</title>
+  <meta name="description" content="Pedí por link: tus clientes arman el pedido en una web con tu carta y te llega ordenado por WhatsApp. Para pizzerías, heladerías y todo local de comida, sin comisiones.">
   <meta name="author" content="Mapa Bianchi">
-  <meta name="theme-color" content="#C7361A">
-  <link rel="canonical" href="https://pedi-directo.vercel.app/">
+  <meta name="theme-color" content="#2346F5">
+  <link rel="canonical" href="https://pedilink.vercel.app/">
 
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Pedí Directo">
+  <meta property="og:site_name" content="Pedilink">
   <meta property="og:locale" content="es_AR">
   <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:title" content="Pedí Directo · Pedidos por WhatsApp para locales de comida">
-  <meta property="og:description" content="Tus clientes arman el pedido con tu carta y te llega listo por WhatsApp. Sin audios, sin idas y vueltas, sin comisiones.">
-  <meta property="og:url" content="https://pedi-directo.vercel.app/">
-  <meta property="og:image" content="https://pedi-directo.vercel.app/img/og-image.png">
+  <meta property="og:title" content="Pedilink · Pedí por link, recibilo por WhatsApp">
+  <meta property="og:description" content="Pedí por link. Tus clientes arman el pedido con tu carta y te llega listo por WhatsApp. Sin audios, sin idas y vueltas, sin comisiones.">
+  <meta property="og:url" content="https://pedilink.vercel.app/">
+  <meta property="og:image" content="https://pedilink.vercel.app/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Pedí Directo: una comanda con el pedido ordenado y el texto Tus clientes arman el pedido, a vos te llega listo por WhatsApp">
+  <meta property="og:image:alt" content="Pedilink, pedí por link: un chat donde el local pasa el link y el pedido llega armado por WhatsApp">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Pedí Directo · Pedidos por WhatsApp para locales de comida">
+  <meta name="twitter:title" content="Pedilink · Pedí por link, recibilo por WhatsApp">
   <meta name="twitter:description" content="Tus clientes arman el pedido con tu carta y te llega listo por WhatsApp. Sin comisiones.">
-  <meta name="twitter:image" content="https://pedi-directo.vercel.app/img/og-image.png">
+  <meta name="twitter:image" content="https://pedilink.vercel.app/img/og-image.png">
 
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -42,14 +42,14 @@
     "@graph": [
       {
         "@type": "WebSite",
-        "name": "Pedí Directo",
-        "url": "https://pedi-directo.vercel.app/",
+        "name": "Pedilink",
+        "url": "https://pedilink.vercel.app/",
         "inLanguage": ["es-AR", "en"],
         "creator": { "@id": "https://mapabianchi.online/#mapa" }
       },
       {
         "@type": "Service",
-        "name": "Pedí Directo",
+        "name": "Pedilink",
         "serviceType": "Web de pedidos por WhatsApp para locales de comida",
         "areaServed": "AR",
         "provider": { "@id": "https://mapabianchi.online/#mapa" },
@@ -74,11 +74,8 @@
 
   <header class="top">
     <nav class="top__nav wrap" aria-label="Principal" data-i18n-aria="nav.aria">
-      <a class="marca" href="#inicio">
-        <span class="marca__icono" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 7h14l-1.5 10.5a2 2 0 0 1-2 1.5h-7a2 2 0 0 1-2-1.5L5 7Z M9 7V5.5a3 3 0 0 1 6 0V7" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
-        </span>
-        Pedí Directo
+      <a class="marca" href="#inicio" aria-label="Pedilink, inicio" data-i18n-aria="marca.aria">
+        <span class="marca__pedi">pedi</span><span class="marca__link">link</span>
       </a>
       <div class="top__links">
         <a class="solo-ancho" href="#como" data-i18n="nav.como">Cómo funciona</a>
@@ -88,14 +85,14 @@
           <button type="button" data-lang="es" aria-pressed="true" aria-label="Ver en español" data-i18n-aria="lang.es"><span aria-hidden="true">ES</span></button>
           <button type="button" data-lang="en" aria-pressed="false" aria-label="Ver en inglés" data-i18n-aria="lang.en"><span aria-hidden="true">EN</span></button>
         </div>
-        <a class="btn btn--rojo btn--chico" href="#contacto" data-i18n="nav.cta">Quiero el mío</a>
+        <a class="btn btn--azul btn--chico" href="#contacto" data-i18n="nav.cta">Quiero el mío</a>
       </div>
     </nav>
   </header>
 
   <main id="main" tabindex="-1">
     <!-- Portada -->
-    <section id="inicio" class="hero band--crema" aria-labelledby="t-hero">
+    <section id="inicio" class="hero band--papel" aria-labelledby="t-hero">
       <div class="wrap hero__grid">
         <div class="hero__txt">
           <p class="etiqueta">
@@ -105,20 +102,24 @@
           <h1 id="t-hero" data-i18n-html="hero.titulo">Tus clientes arman el pedido. <em>A vos te llega listo</em> por WhatsApp.</h1>
           <p class="hero__bajada" data-i18n="hero.bajada">Una web con tu carta y tu marca donde eligen todo, desde la pizza mitad y mitad hasta el kilo de helado con cuatro sabores, y te mandan el pedido ordenado. Sin audios, sin idas y vueltas, sin comisiones por pedido.</p>
           <div class="btns">
-            <a class="btn btn--rojo" href="https://order-to-whatsapp.vercel.app" target="_blank" rel="noopener" data-i18n="hero.demo">Probar la demo en vivo</a>
+            <a class="btn btn--azul" href="https://order-to-whatsapp.vercel.app" target="_blank" rel="noopener" data-i18n="hero.demo">Probar la demo en vivo</a>
             <a class="btn btn--borde" href="#planes" data-i18n="hero.planes">Ver planes</a>
           </div>
         </div>
 
-        <div class="comanda-zona">
-          <div class="disco disco--rojo" aria-hidden="true"></div>
-          <div class="disco disco--mostaza" aria-hidden="true"></div>
-          <div class="comanda-giro">
-            <div class="comanda-corte">
-              <figure class="comanda" role="img" aria-label="Ejemplo de pedido: una pizza gigante de tres gustos, una chica mitad y mitad, seis empanadas y una gaseosa, con dirección y forma de pago" data-i18n-aria="hero.comanda">
-                <div class="comanda__c comanda__t" data-i18n="c.nuevo">NUEVO PEDIDO</div>
-                <div class="comanda__c comanda__gris">N.º 4821 · 21:14 h</div>
-                <hr>
+        <div class="chat-zona">
+          <div class="disco disco--azul" aria-hidden="true"></div>
+          <div class="disco disco--lima" aria-hidden="true"></div>
+          <figure class="chat" role="img" aria-label="Ejemplo de conversación: el cliente pide hacer un pedido, el local le pasa el link y el pedido llega armado, con una pizza gigante de tres gustos, una chica mitad y mitad, seis empanadas y una gaseosa" data-i18n-aria="hero.chat">
+            <div class="chat__top">
+              <span class="chat__avatar" aria-hidden="true">TL</span>
+              <span><b data-i18n="chat.local">Tu local</b><small data-i18n="chat.estado">en línea</small></span>
+            </div>
+            <div class="chat__cuerpo">
+              <p class="burbuja burbuja--cliente b1" data-i18n="chat.hola">Hola, ¿puedo hacer un pedido?</p>
+              <p class="burbuja burbuja--local b2"><span data-i18n="chat.link">¡Hola, Sofi! Te paso el link para que lo armes:</span> <span class="chat__link">pedilink.app/tulocal</span></p>
+              <div class="burbuja burbuja--cliente burbuja--pedido b3">
+                <div class="comanda__t" data-i18n="c.nuevo">NUEVO PEDIDO</div>
                 <div class="comanda__cat" data-i18n="c.pizzas">PIZZAS</div>
                 <div data-i18n="c.p1">1 × Gigante 3 gustos</div>
                 <div class="comanda__sub" data-i18n-html="c.p1d">½ Muzza · ¼ Jamón<br>¼ Fugazzeta</div>
@@ -131,9 +132,9 @@
                 <div>DELIVERY · Cabildo 1234, 3.º B</div>
                 <div data-i18n="c.pago">PAGO · Efectivo</div>
                 <div class="sello" data-i18n="c.sello">LISTO PARA COCINA</div>
-              </figure>
+              </div>
             </div>
-          </div>
+          </figure>
         </div>
       </div>
     </section>
@@ -169,7 +170,7 @@
     </section>
 
     <!-- Cómo funciona -->
-    <section id="como" class="band band--tomate" aria-labelledby="t-como">
+    <section id="como" class="band band--azul" aria-labelledby="t-como">
       <div class="wrap">
         <h2 id="t-como" class="h2 revelar" data-i18n="como.titulo">Cómo funciona</h2>
         <ol class="pasos">
@@ -186,14 +187,14 @@
         <h2 id="t-incluye" class="h2 revelar" data-i18n="inc.titulo">Qué incluye</h2>
         <p class="bajada revelar" data-i18n="inc.bajada">Hecha a medida con tu carta, tus colores y tu logo. Pensada primero para el celular, que es desde donde pide tu cliente.</p>
         <ul class="grilla">
-          <li class="tarjeta tarjeta--borde revelar" style="--i:0"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.1.t">Tu carta completa</h3><p data-i18n="inc.1.d">Categorías, buscador y descripciones de cada plato.</p></li>
-          <li class="tarjeta tarjeta--borde revelar" style="--i:1"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.2.t">Productos armables</h3><p data-i18n="inc.2.d">Pizza por gustos, helado por sabores, burger con extras, combos con opciones.</p></li>
-          <li class="tarjeta tarjeta--borde revelar" style="--i:2"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.3.t">Promos y combos</h3><p data-i18n="inc.3.d">Con lo que el cliente tenga que elegir: gustos, piezas, guarnición o bebida.</p></li>
-          <li class="tarjeta tarjeta--borde revelar" style="--i:3"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.4.t">Bebidas y postres sugeridos</h3><p data-i18n="inc.4.d">Antes de enviar, una fila de sugerencias que suma ticket.</p></li>
-          <li class="tarjeta tarjeta--borde revelar" style="--i:0"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.5.t">Entrega o retiro</h3><p data-i18n="inc.5.d">Nombre, teléfono, dirección y forma de pago, guardados para la próxima.</p></li>
-          <li class="tarjeta tarjeta--borde revelar" style="--i:1"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.6.t">Horarios de atención</h3><p data-i18n="inc.6.d">Muestra si estás abierto y cuándo abrís.</p></li>
-          <li class="tarjeta tarjeta--borde revelar" style="--i:2"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.7.t">Español e inglés</h3><p data-i18n="inc.7.d">Para turistas, con el pedido siempre en español para vos.</p></li>
-          <li class="tarjeta tarjeta--borde revelar" style="--i:3"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#C7361A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.8.t">Accesible y liviana</h3><p data-i18n="inc.8.d">Carga rápido en cualquier celular y se usa con teclado o lector de pantalla.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:0"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#2346F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.1.t">Tu carta completa</h3><p data-i18n="inc.1.d">Categorías, buscador y descripciones de cada plato.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:1"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#2346F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.2.t">Productos armables</h3><p data-i18n="inc.2.d">Pizza por gustos, helado por sabores, burger con extras, combos con opciones.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:2"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#2346F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.3.t">Promos y combos</h3><p data-i18n="inc.3.d">Con lo que el cliente tenga que elegir: gustos, piezas, guarnición o bebida.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:3"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#2346F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.4.t">Bebidas y postres sugeridos</h3><p data-i18n="inc.4.d">Antes de enviar, una fila de sugerencias que suma ticket.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:0"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#2346F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.5.t">Entrega o retiro</h3><p data-i18n="inc.5.d">Nombre, teléfono, dirección y forma de pago, guardados para la próxima.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:1"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#2346F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.6.t">Horarios de atención</h3><p data-i18n="inc.6.d">Muestra si estás abierto y cuándo abrís.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:2"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#2346F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.7.t">Español e inglés</h3><p data-i18n="inc.7.d">Para turistas, con el pedido siempre en español para vos.</p></li>
+          <li class="tarjeta tarjeta--borde revelar" style="--i:3"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="#2346F5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-i18n="inc.8.t">Accesible y liviana</h3><p data-i18n="inc.8.d">Carga rápido en cualquier celular y se usa con teclado o lector de pantalla.</p></li>
         </ul>
       </div>
     </section>
@@ -215,7 +216,7 @@
     </section>
 
     <!-- Planes -->
-    <section id="planes" class="band band--crema" aria-labelledby="t-planes">
+    <section id="planes" class="band band--papel" aria-labelledby="t-planes">
       <div class="wrap">
         <h2 id="t-planes" class="h2 revelar" data-i18n="planes.titulo">Planes</h2>
         <p class="bajada revelar" data-i18n="planes.bajada">Pago único de instalación. Sin comisiones por pedido.</p>
@@ -261,7 +262,7 @@
           <h2 id="t-caso" class="h2 h2--md" data-i18n="caso.t">Pizzería</h2>
           <p data-i18n="caso.d">Carta completa con pizzas de hasta 4 gustos, promos de mediodía y noche, bebidas por tamaño y versión en inglés.</p>
         </div>
-        <a class="btn btn--rojo" href="https://order-to-whatsapp.vercel.app" target="_blank" rel="noopener" data-i18n="caso.cta">Ver la web en vivo</a>
+        <a class="btn btn--azul" href="https://order-to-whatsapp.vercel.app" target="_blank" rel="noopener" data-i18n="caso.cta">Ver la web en vivo</a>
       </div>
     </section>
 
@@ -292,7 +293,7 @@
 
   <footer class="pie">
     <div class="wrap">
-      <span><b>Pedí Directo</b> · <span data-i18n="pie.desc">pedidos por WhatsApp para locales de comida</span></span>
+      <span><b>Pedilink</b> · <span data-i18n="pie.desc">pedí por link, recibilo por WhatsApp</span></span>
       <span><span data-i18n="pie.firma">Diseñado por</span> <a href="https://mapabianchi.online" target="_blank" rel="noopener">Mapa Bianchi</a></span>
     </div>
   </footer>

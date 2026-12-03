@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pedi-directo.vercel.app/sitemap.xml
+Sitemap: https://pedilink.vercel.app/sitemap.xml
