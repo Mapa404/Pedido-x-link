@@ -121,6 +121,7 @@ window.TEXTOS = {
     "plan1.2": "Your whole menu loaded",
     "plan1.3": "Organized orders in your WhatsApp",
     "plan1.4": "Text for the automatic welcome message",
+    "plan1.5": "Hosted on your own server; if you don't have one, it's quoted separately",
     "plan1.cta": "I want the plan without prices",
     "plan2.badge": "Recommended",
     "plan2.t": "With prices",
@@ -163,6 +164,7 @@ window.TEXTOS = {
     "faq.6.q": "How long does it take?",
     "faq.6.a": "It depends on the size of your menu. I'll give you the timeline along with the quote.",
 
+    "pie.contacto": "Contact:",
     "pie.desc": "orders reach you ready on WhatsApp",
     "pie.firma": "Designed by"
   }
