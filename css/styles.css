@@ -121,7 +121,7 @@ a:hover { color: var(--tinta); }
 
 .mail { background: var(--tinta); color: #fff; border-radius: 28px; padding: clamp(30px, 4vw, 56px); display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
 .mail__txt { flex: 1 1 400px; min-width: 0; }
-.mail .etiqueta { margin-bottom: 14px; }
+.mail .etiqueta, .copialo .etiqueta { margin-bottom: 14px; }
 .mail__txt p:last-child { margin-top: 16px; color: #C9D1EA; font-size: 17px; }
 .mail__pasos { flex: 1 1 320px; min-width: 0; list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .mail__pasos li { display: flex; gap: 14px; align-items: center; background: #1C2647; border-radius: 16px; padding: 16px 18px; }
@@ -144,6 +144,16 @@ a:hover { color: var(--tinta); }
 .plan .btn { margin-top: 28px; }
 .plan__badge { position: absolute; top: -14px; right: 28px; background: var(--lima); color: var(--tinta); font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: var(--pill); }
 .nota { margin-top: 28px; max-width: 760px; color: var(--tinta-2); font-size: 15px; line-height: 1.55; }
+.moneda { margin: 8px 0 0; color: var(--tinta-2); font-size: 15px; }
+.copialo { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 56px; align-items: center; }
+.copialo .h2 { margin-bottom: 16px; }
+.copialo__lista { margin: 20px 0; padding-left: 22px; color: var(--tinta-2); }
+.copialo__lista li { margin-bottom: 8px; }
+.copialo__priv { font-size: 15px; }
+.copialo__priv a { color: var(--azul); }
+.copialo__img { margin: 0; justify-self: center; max-width: 360px; width: 100%; }
+.copialo__img img { display: block; width: 100%; height: auto; border-radius: 22px; border: 3px solid var(--tinta); box-shadow: 10px 10px 0 var(--tinta); }
+@media (max-width: 860px) { .copialo { grid-template-columns: 1fr; gap: 36px; } .copialo__img { max-width: 300px; } }
 .extras { margin-top: 16px; color: var(--tinta-2); font-size: 16px; }
 .extras b { color: var(--tinta); }
 

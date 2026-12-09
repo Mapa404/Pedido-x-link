@@ -12,6 +12,7 @@
   $$("[data-i18n]").forEach((el) => { es[el.dataset.i18n] = el.textContent.trim(); });
   $$("[data-i18n-html]").forEach((el) => { es[el.dataset.i18nHtml] = el.innerHTML.trim(); });
   $$("[data-i18n-aria]").forEach((el) => { es[el.dataset.i18nAria] = el.getAttribute("aria-label"); });
+  $$("[data-i18n-alt]").forEach((el) => { es[el.dataset.i18nAlt] = el.getAttribute("alt"); });
   const dic = { es, en: T.en };
 
   let idioma = leer("pl-idioma") || ((navigator.language || "es").toLowerCase().startsWith("en") ? "en" : "es");
@@ -27,7 +28,9 @@
     // Solo textos propios del diccionario (nunca contenido del usuario)
     $$("[data-i18n-html]").forEach((el) => { const v = d[el.dataset.i18nHtml]; if (v != null) el.innerHTML = v; });
     $$("[data-i18n-aria]").forEach((el) => { const v = d[el.dataset.i18nAria]; if (v != null) el.setAttribute("aria-label", v); });
+    $$("[data-i18n-alt]").forEach((el) => { const v = d[el.dataset.i18nAlt]; if (v != null) el.setAttribute("alt", v); });
     $$("[data-lang]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === lg)));
+    monedas();
     reiniciarRota();
   }
   $$("[data-lang]").forEach((b) => b.addEventListener("click", () => {
@@ -35,6 +38,17 @@
     guardar("pl-idioma", b.dataset.lang);
     aplicar(b.dataset.lang);
   }));
+
+  /* ---------- Precios en pesos si la visita es desde Argentina ---------- */
+  // Se decide por la zona horaria del dispositivo; si no se puede leer, quedan en dólares
+  let enArgentina = false;
+  try { enArgentina = /^America\/(Argentina\/|Buenos_Aires$)/.test(Intl.DateTimeFormat().resolvedOptions().timeZone || ""); } catch (e) { /* queda en dólares */ }
+  function monedas() {
+    if (!enArgentina) return;
+    $$(".monto[data-ars]").forEach((el) => { el.textContent = el.dataset.ars; });
+    const aviso = document.getElementById("moneda");
+    if (aviso) aviso.hidden = false;
+  }
 
   /* ---------- Palabra que rota en la etiqueta ---------- */
   const rota = document.getElementById("rota");

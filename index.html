@@ -222,22 +222,44 @@
       </div>
     </section>
 
+    <!-- Extensión Copialo X Link -->
+    <section id="copialo" class="band" aria-labelledby="t-copialo">
+      <div class="wrap copialo">
+        <div class="copialo__txt revelar">
+          <p class="etiqueta" data-i18n="cx.eti">Incluida en todos los planes</p>
+          <h2 id="t-copialo" class="h2 h2--md" data-i18n="cx.titulo">Y los mensajes de todos los días, siempre a mano</h2>
+          <p data-i18n="cx.texto">Copialo X Link es una extensión de Chrome para el que atiende. Guarda los mensajes que mandás siempre (el saludo, el alias para pagar, los horarios, el link de pedidos) y los copia con un clic.</p>
+          <ul class="copialo__lista">
+            <li data-i18n="cx.1">Copiás con un clic o escribís un atajo, como /link, en WhatsApp Web</li>
+            <li data-i18n="cx.2">Ordenás por categorías y marcás favoritos</li>
+            <li data-i18n="cx.3">Se guarda en tu computadora: sin cuentas y sin mandar datos a ningún lado</li>
+          </ul>
+          <p class="copialo__priv"><a href="copialo-x-link/privacidad/" data-i18n="cx.priv">Política de privacidad de la extensión</a></p>
+        </div>
+        <figure class="copialo__img revelar">
+          <img src="img/copialo-x-link.webp" width="640" height="940" loading="lazy" alt="La extensión Copialo X Link abierta: buscador, categorías y mensajes guardados como Saludo, Alias de pago, Horarios y Link de pedidos, cada uno con botón para copiar" data-i18n-alt="cx.alt">
+        </figure>
+      </div>
+    </section>
+
     <!-- Planes -->
     <section id="planes" class="band band--papel" aria-labelledby="t-planes">
       <div class="wrap">
         <h2 id="t-planes" class="h2 revelar" data-i18n="planes.titulo">Planes</h2>
         <p class="bajada revelar" data-i18n="planes.bajada">Pago único de instalación. Sin comisiones por pedido.</p>
+        <p class="moneda revelar" id="moneda" hidden data-i18n="moneda.ars">Precios en pesos argentinos.</p>
         <div class="planes">
           <article class="plan revelar" style="--i:0" aria-labelledby="t-plan1">
             <h3 id="t-plan1" data-i18n="plan1.t">Sin precios</h3>
             <p class="plan__desc" data-i18n="plan1.d">El cliente arma el pedido y vos le confirmás el precio por WhatsApp.</p>
-            <p class="plan__precio"><small data-i18n="desde">Desde</small> <strong>USD 80</strong></p>
+            <p class="plan__precio"><small data-i18n="desde">Desde</small> <strong class="monto" data-ars="$100.000">USD 80</strong></p>
             <p class="plan__nota" data-i18n="plan1.nota">Pago único de instalación</p>
             <ul>
               <li data-i18n="plan1.1">Diseño con tu marca</li>
               <li data-i18n="plan1.2">Carga de toda tu carta</li>
               <li data-i18n="plan1.3">Pedido ordenado en tu WhatsApp</li>
               <li data-i18n="plan1.4">Texto del mensaje automático de bienvenida</li>
+              <li data-i18n="plan1.6">Extensión Copialo X Link para tus mensajes frecuentes</li>
               <li data-i18n="plan1.5">Se publica en tu servidor; si no tenés, se cotiza aparte</li>
             </ul>
             <a class="btn btn--borde" href="https://wa.me/5491156448492?text=Hola%2C%20Mapa.%20Me%20interesa%20el%20plan%20sin%20precios%20de%20Pedido%20x%20link." target="_blank" rel="noopener" data-i18n="plan1.cta">Quiero el plan sin precios</a>
@@ -246,8 +268,8 @@
             <span class="plan__badge" data-i18n="plan2.badge">Recomendado</span>
             <h3 id="t-plan2" data-i18n="plan2.t">Con precios</h3>
             <p class="plan__desc" data-i18n="plan2.d">El cliente ve los precios y el total antes de enviar.</p>
-            <p class="plan__precio"><small data-i18n="desde">Desde</small> <strong>USD 200</strong></p>
-            <p class="plan__nota" data-i18n="plan2.nota">Instalación + abono desde USD 10 por mes</p>
+            <p class="plan__precio"><small data-i18n="desde">Desde</small> <strong class="monto" data-ars="$200.000">USD 200</strong></p>
+            <p class="plan__nota" data-i18n-html="plan2.nota">Instalación + abono desde <span class="monto" data-ars="$12.500">USD 10</span> por mes</p>
             <ul>
               <li data-i18n="plan2.1">Todo lo del plan sin precios</li>
               <li data-i18n="plan2.2">Precios y total estimado en la web</li>
