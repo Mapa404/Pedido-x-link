@@ -205,9 +205,9 @@ window.TEXTOS = {
     "faq.3.q": "Is there a commission per order?",
     "faq.3.a": "No. You pay for setup once and, if you choose the plan with prices, a small fee each time you change your prices. You provide the hosting; if you don't have any, it's quoted separately.",
     "faq.4.q": "What if I change my menu?",
-    "faq.4.a": "You update prices yourself with the plan with prices. Adding new dishes or changing the structure is quoted separately.",
+    "faq.4.a": "With the plan with prices, each price update has a fixed cost. Adding new dishes or changing the structure is quoted separately.",
     "faq.5.q": "Where is it published?",
-    "faq.5.a": "On your own domain or a subdomain, for example yourplace.com/orders.",
+    "faq.5.a": "On your own server, with your domain or a subdomain, for example yourplace.com/orders. If you don't have a server, I'll help you set one up or it's quoted separately.",
     "faq.6.q": "How long does it take?",
     "faq.6.a": "It depends on the size of your menu. I'll give you the timeline along with the quote.",
 
