@@ -51,7 +51,6 @@ window.TEXTOS = {
     "c.e1": "6 × Mild beef",
     "c.bebidas": "DRINKS",
     "c.pago": "PAYMENT · Cash",
-    "c.sello": "READY FOR THE KITCHEN",
 
     "prob.titulo": "Taking orders over chat is slow: scattered questions, voice notes, unclear flavors and incomplete addresses.",
     "prob.1.t": "Less back and forth",
