@@ -157,7 +157,7 @@ window.TEXTOS = {
     "arr.titulo": "Your link up and running in 48 hours",
     "arr.bajada": "Nothing to learn, no system to set up. You send me your menu; I send you back the link, ready to use.",
     "arr.1.t": "Send me your menu",
-    "arr.1.d": "In the spreadsheet I give you, or a photo of the menu you already have.",
+    "arr.1.d": "In whatever format you have it: a spreadsheet, a photo, a PDF.",
     "arr.2.t": "I build your link",
     "arr.2.d": "With your logo, your colors and your rules: toppings, sizes, combos.",
     "arr.3.t": "Add it to your greeting",
