@@ -117,6 +117,21 @@ a:hover { color: var(--tinta); }
   .blob--lima { width: 80vw; height: 120px; right: 20vw; bottom: 30px; }
 }
 
+/* Chat del hero con la estética de WhatsApp */
+.chat--wa .chat__estado { display: flex; align-items: center; justify-content: space-between; padding: 12px 22px 4px; background: #0A6B5C; color: #fff; font-size: 13px; font-weight: 700; }
+.chat__isla { width: 86px; height: 24px; border-radius: var(--pill); background: var(--tinta); }
+.chat__senal { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
+.chat__senal i { width: 3px; background: #fff; border-radius: 1px; }
+.chat__senal i:nth-child(1) { height: 4px; } .chat__senal i:nth-child(2) { height: 6px; } .chat__senal i:nth-child(3) { height: 9px; } .chat__senal i:nth-child(4) { height: 12px; }
+.chat--wa .chat__top { background: #0A6B5C; padding-top: 8px; }
+.chat__volver { font-size: 20px; line-height: 1; margin-right: -2px; }
+.chat--wa .chat__top small { color: #E3F4EF; }
+.chat--wa .chat__cuerpo { background: #EFEAE2; }
+.chat--wa .burbuja { box-shadow: 0 1px 1px rgba(11, 20, 26, .13); }
+.chat--wa .burbuja--cliente { border: 0; }
+.chat--wa .burbuja--local { background: #D9FDD3; color: #111B21; }
+.chat--wa .chat__link { color: #0B6BA8; }
+
 /* ---------- Secciones ---------- */
 .sec { position: relative; z-index: 1; padding: clamp(20px, 3vw, 32px) var(--pad); }
 .sec--ultima { position: relative; padding-top: clamp(64px, 8vw, 120px); padding-bottom: clamp(72px, 9vw, 140px); }
