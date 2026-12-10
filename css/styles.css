@@ -118,7 +118,8 @@ a:hover { color: var(--tinta); }
 }
 
 /* Chat del hero con la estética de WhatsApp */
-.chat--wa .chat__estado { display: flex; align-items: center; justify-content: space-between; padding: 12px 22px 4px; background: #0A6B5C; color: #fff; font-size: 13px; font-weight: 700; }
+.chat--wa { background: #0A6B5C; }
+.chat--wa .chat__estado { position: relative; z-index: 1; margin-bottom: -1px; display: flex; align-items: center; justify-content: space-between; padding: 12px 22px 4px; background: #0A6B5C; color: #fff; font-size: 13px; font-weight: 700; }
 .chat__isla { width: 86px; height: 24px; border-radius: var(--pill); background: var(--tinta); }
 .chat__senal { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
 .chat__senal i { width: 3px; background: #fff; border-radius: 1px; }
@@ -165,7 +166,7 @@ a:hover { color: var(--tinta); }
 .ad__lista li::before { content: ""; position: absolute; left: 0; top: .7em; width: 12px; height: 2px; background: #6E789A; }
 .problema__cierre { font-weight: 600; color: #fff; max-width: 520px; }
 .problema__chat { justify-self: center; width: 100%; max-width: 270px; }
-.telefono--chico { max-width: 270px; padding: 8px; border-radius: 36px; box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .16), 0 24px 50px rgba(0, 0, 0, .4); transform: rotate(-2deg); }
+.telefono--chico { max-width: 270px; padding: 8px; border-radius: 36px; box-shadow: 0 24px 50px rgba(0, 0, 0, .4); transform: rotate(-2deg); }
 .telefono--chico .chat--mini { border-radius: 28px; box-shadow: none; }
 .telefono--chico .chat__estado { padding: 10px 20px 2px; font-size: 12px; }
 .telefono--chico .chat__isla { width: 70px; height: 20px; }
