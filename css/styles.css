@@ -253,8 +253,6 @@ a:hover { color: var(--tinta); }
   .js .b3 { animation: mensaje .5s cubic-bezier(.2, 1.3, .4, 1) 2.1s both; }
   .js .sello { animation: sellar .45s cubic-bezier(.2, 1.6, .4, 1) 2.9s both; }
   .burbuja { transform-origin: left bottom; }
-  .js .blob--azul { animation: aparecer .9s ease .05s both; }
-  .js .blob--lima { animation: aparecer-lima .9s ease .3s both; }
   @keyframes mensaje { from { opacity: 0; transform: translateY(14px) scale(.9); } }
   @keyframes sellar {
     from { opacity: 0; transform: rotate(-4deg) scale(2.4); }
@@ -262,7 +260,14 @@ a:hover { color: var(--tinta); }
   }
   @keyframes aparecer { from { transform: scale(.6); opacity: 0; } }
   @keyframes aparecer-lima { from { transform: rotate(-28deg) scaleX(.3); opacity: 0; } }
-  .js .blob--izq, .js .blob--izq-lima { animation: none; }
+
+  /* Manchas que flotan (se mueve con translate para no pisar la rotación) */
+  .blob--azul { animation-name: aparecer, flotar-a; animation-duration: .9s, 9s; animation-timing-function: ease, ease-in-out; animation-delay: .05s, 0s; animation-iteration-count: 1, infinite; animation-direction: normal, alternate; animation-fill-mode: both, none; }
+  .blob--lima { animation-name: aparecer-lima, flotar-b; animation-duration: .9s, 7s; animation-timing-function: ease, ease-in-out; animation-delay: .3s, 0s; animation-iteration-count: 1, infinite; animation-direction: normal, alternate; animation-fill-mode: both, none; }
+  .js .blob--izq, .blob--izq { animation: flotar-b 10s ease-in-out infinite alternate; }
+  .js .blob--izq-lima, .blob--izq-lima { animation: flotar-a 8s ease-in-out infinite alternate; }
+  @keyframes flotar-a { 0% { translate: 0 0; } 50% { translate: 14px -20px; } 100% { translate: -10px 12px; } }
+  @keyframes flotar-b { 0% { translate: 0 0; } 50% { translate: -18px 14px; } 100% { translate: 12px -16px; } }
 
   /* Aparición al scrollear */
   .js .revelar { opacity: 0; transform: translateY(22px); transition: opacity .6s ease, transform .6s ease; transition-delay: calc(var(--i, 0) * 80ms); }
