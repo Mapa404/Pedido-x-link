@@ -76,7 +76,8 @@ a:hover { color: var(--tinta); }
 .enlace:hover { color: var(--azul); }
 
 /* ---------- Portada ---------- */
-.hero { position: relative; padding: clamp(32px, 5vw, 72px) var(--pad) clamp(56px, 7vw, 96px); overflow: hidden; }
+.hero { position: relative; padding: clamp(32px, 5vw, 72px) var(--pad) clamp(56px, 7vw, 96px); overflow-x: clip; overflow-y: visible; }
+.hero__grid { z-index: 1; }
 .hero__grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); align-items: center; gap: 48px; }
 .etiqueta { display: inline-block; background: var(--lima); color: var(--tinta); font-size: 12.5px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; padding: 5px 12px; border-radius: var(--pill); }
 .hero .etiqueta { margin-bottom: 20px; }
@@ -117,7 +118,7 @@ a:hover { color: var(--tinta); }
 }
 
 /* ---------- Secciones ---------- */
-.sec { padding: clamp(20px, 3vw, 32px) var(--pad); }
+.sec { position: relative; z-index: 1; padding: clamp(20px, 3vw, 32px) var(--pad); }
 .sec--ultima { position: relative; clip-path: inset(-240px 0 0 0); padding-top: clamp(64px, 8vw, 120px); padding-bottom: clamp(72px, 9vw, 140px); }
 .sec--ultima .cierre { z-index: 1; }
 .blob--izq { top: auto; right: auto; left: max(-260px, -20vw); bottom: -200px; width: min(560px, 56vw); }
