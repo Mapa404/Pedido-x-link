@@ -254,6 +254,11 @@ a:hover { color: var(--tinta); }
 
 /* Pie */
 .pie { position: relative; z-index: 1; background: #fff; padding: 12px var(--pad); border-top: 1px solid var(--linea); }
+.top__yt { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 4px; color: var(--tinta-2); font-size: 14.5px; font-weight: 500; text-decoration: none; }
+.top__yt:hover { color: var(--tinta); }
+.pie__redes { display: flex; flex-wrap: wrap; gap: 10px; }
+.pie__yt-ico { display: grid; place-items: center; width: 30px; height: 30px; }
+.pie__wa.pie__yt:hover { border-color: #FF0000; background: #FFF3F3; }
 .pie__wa { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 15px; text-decoration: none; padding: 4px 14px 4px 4px; border: 1px solid var(--linea); border-radius: var(--pill); transition: border-color .2s ease, background-color .2s ease; }
 .pie__wa:hover { color: var(--azul); border-color: #25D366; background: #F1FBF4; }
 .pie__wa-ico { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #1FA855; }
