@@ -115,7 +115,10 @@ a:hover { color: var(--tinta); }
 
 /* ---------- Secciones ---------- */
 .sec { padding: clamp(20px, 3vw, 32px) var(--pad); }
-.sec--ultima { padding-bottom: clamp(48px, 6vw, 80px); }
+.sec--ultima { position: relative; overflow: hidden; padding-top: clamp(64px, 8vw, 120px); padding-bottom: clamp(72px, 9vw, 140px); }
+.sec--ultima .cierre { z-index: 1; }
+.blob--izq { top: auto; right: auto; left: max(-260px, -20vw); bottom: -200px; width: min(560px, 56vw); }
+.blob--izq-lima { right: auto; bottom: auto; left: min(200px, 16vw); top: 70px; transform: rotate(28deg); }
 .panel { border-radius: var(--radio); padding: clamp(28px, 4.5vw, 56px); }
 .panel--papel { background: var(--papel); }
 .panel--tinta { background: var(--tinta); color: #fff; }
@@ -213,10 +216,10 @@ a:hover { color: var(--tinta); }
 .faq details p { padding: 0 0 16px; color: var(--tinta-2); font-size: 15.5px; }
 
 /* Cierre: banda azul */
-.cierre { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between; }
+.cierre { position: relative; overflow: hidden; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between; }
 .cierre > div:first-child { flex: 1 1 420px; min-width: 0; position: relative; z-index: 1; }
 .cierre .etiqueta { margin-bottom: 14px; }
-.cierre p:last-child { margin-top: 10px; color: #DCE2FD; }
+.cierre p:last-child { margin-top: 10px; color: #C9D1EA; }
 .cierre__btns { display: flex; flex-wrap: wrap; gap: 12px; position: relative; z-index: 1; }
 .cierre__curva { position: absolute; right: -120px; top: -160px; width: 420px; height: 420px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .22); }
 
@@ -257,6 +260,7 @@ a:hover { color: var(--tinta); }
   }
   @keyframes aparecer { from { transform: scale(.6); opacity: 0; } }
   @keyframes aparecer-lima { from { transform: rotate(-28deg) scaleX(.3); opacity: 0; } }
+  .js .blob--izq, .js .blob--izq-lima { animation: none; }
 
   /* Aparición al scrollear */
   .js .revelar { opacity: 0; transform: translateY(22px); transition: opacity .6s ease, transform .6s ease; transition-delay: calc(var(--i, 0) * 80ms); }
