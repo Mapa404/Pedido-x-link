@@ -146,15 +146,52 @@
       </div>
     </section>
 
-    <!-- Problema -->
+    <!-- Problema: antes y después -->
     <section class="band" aria-labelledby="t-problema">
       <div class="wrap">
-        <h2 id="t-problema" class="h2--problema revelar" data-i18n="prob.titulo">Tomar pedidos por chat es lento: preguntas sueltas, audios, gustos que no quedan claros y direcciones incompletas.</h2>
-        <ul class="grilla">
-          <li class="tarjeta revelar" style="--i:0"><h3 data-i18n="prob.1.t">Menos idas y vueltas</h3><p data-i18n="prob.1.d">El cliente elige con la carta a la vista. Llega una sola vez, con todo.</p></li>
-          <li class="tarjeta revelar" style="--i:1"><h3 data-i18n="prob.2.t">Menos errores</h3><p data-i18n="prob.2.d">Gustos, tamaños, aclaraciones y dirección completa, en el mismo formato siempre.</p></li>
-          <li class="tarjeta revelar" style="--i:2"><h3 data-i18n="prob.3.t">Sin comisiones</h3><p data-i18n="prob.3.d">El pedido es tuyo y el cliente también. No hay intermediarios cobrando por cada venta.</p></li>
-        </ul>
+        <h2 id="t-problema" class="h2 revelar" data-i18n="ad.titulo">Así se toma un pedido hoy. Y así, con un link.</h2>
+        <p class="bajada revelar" data-i18n="ad.bajada">El primer contacto se resuelve solo: en vez de esperar a que te digan qué quieren, les llega el link y vos recibís el pedido completo.</p>
+        <div class="ad">
+          <figure class="ad__col revelar" style="--i:0">
+            <figcaption class="ad__eti ad__eti--antes"><span data-i18n="ad.antes">Hoy</span> <b data-i18n="ad.antes.n">12 mensajes</b></figcaption>
+            <div class="chat chat--gris" role="img" aria-label="Ejemplo de un pedido tomado a mano: doce mensajes entre el cliente y el local preguntando gustos, tamaño, un audio, la dirección y el piso" data-i18n-aria="ad.antes.aria">
+              <div class="chat__top"><span class="chat__avatar" aria-hidden="true">TL</span><span><b data-i18n="chat.local">Tu local</b><small data-i18n="chat.estado">en línea</small></span></div>
+              <div class="chat__cuerpo">
+                <p class="burbuja burbuja--cliente" data-i18n="ad.a1">Hola, ¿hacen envíos?</p>
+                <p class="burbuja burbuja--gris" data-i18n="ad.a2">Hola, sí. ¿Qué te mando?</p>
+                <p class="burbuja burbuja--cliente" data-i18n="ad.a3">¿Qué gustos tienen?</p>
+                <p class="burbuja burbuja--gris" data-i18n="ad.a4">Muzza, napolitana, fugazzeta, calabresa, jamón y morrones…</p>
+                <p class="burbuja burbuja--cliente" data-i18n="ad.a5">¿La grande de cuántas porciones es?</p>
+                <p class="burbuja burbuja--gris" data-i18n="ad.a6">De 8.</p>
+                <p class="burbuja burbuja--cliente burbuja--audio"><span aria-hidden="true">▶︎ ▁▃▅▂▆▃▁▄▂</span> 0:42</p>
+                <p class="burbuja burbuja--gris" data-i18n="ad.a8">Perdón, ¿mitad qué y mitad qué?</p>
+                <p class="burbuja burbuja--cliente" data-i18n="ad.a9">Mitad muzza, mitad fuga. Y 6 de carne.</p>
+                <p class="burbuja burbuja--gris" data-i18n="ad.a10">¿Dirección?</p>
+                <p class="burbuja burbuja--cliente" data-i18n="ad.a11">Cabildo 1234</p>
+                <p class="burbuja burbuja--gris" data-i18n="ad.a12">¿Piso y depto?</p>
+              </div>
+            </div>
+          </figure>
+          <figure class="ad__col revelar" style="--i:1">
+            <figcaption class="ad__eti ad__eti--despues"><span data-i18n="ad.despues">Con Pedido x link</span> <b data-i18n="ad.despues.n">3 mensajes</b></figcaption>
+            <div class="chat" role="img" aria-label="El mismo pedido con Pedido x link: el cliente saluda, el local le pasa el link y llega el pedido completo con gustos, empanadas, dirección y forma de pago" data-i18n-aria="ad.despues.aria">
+              <div class="chat__top"><span class="chat__avatar" aria-hidden="true">TL</span><span><b data-i18n="chat.local">Tu local</b><small data-i18n="chat.estado">en línea</small></span></div>
+              <div class="chat__cuerpo">
+                <p class="burbuja burbuja--cliente" data-i18n="ad.a1">Hola, ¿hacen envíos?</p>
+                <p class="burbuja burbuja--local"><span data-i18n="ad.d2">¡Hola! Armá tu pedido acá:</span> <span class="chat__link">pedidoxlink.app/tulocal</span></p>
+                <div class="burbuja burbuja--cliente burbuja--pedido">
+                  <div class="comanda__t" data-i18n="c.nuevo">NUEVO PEDIDO</div>
+                  <div data-i18n="ad.d3a">1 × Grande ½ Muzza · ½ Fugazzeta</div>
+                  <div data-i18n="ad.d3b">6 × Empanadas de carne</div>
+                  <hr>
+                  <div>DELIVERY · Cabildo 1234, 3.º B</div>
+                  <div data-i18n="c.pago">PAGO · Efectivo</div>
+                  <div class="sello" data-i18n="c.sello">LISTO PARA COCINA</div>
+                </div>
+              </div>
+            </div>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -184,6 +221,19 @@
           <li class="paso revelar" style="--i:0"><span class="paso__n" aria-hidden="true">1</span><h3 data-i18n="como.1.t">Te escriben por WhatsApp</h3><p data-i18n="como.1.d">Les llega solo un mensaje de bienvenida con el link a tu carta.</p></li>
           <li class="paso revelar" style="--i:1"><span class="paso__n" aria-hidden="true">2</span><h3 data-i18n="como.2.t">Arman el pedido</h3><p data-i18n="como.2.d">Gustos, sabores, tamaños, combos y bebidas, con tu carta a la vista. Cargan su dirección y forma de pago.</p></li>
           <li class="paso revelar" style="--i:2"><span class="paso__n" aria-hidden="true">3</span><h3 data-i18n="como.3.t">Te llega listo</h3><p data-i18n="como.3.d">El pedido entra a tu WhatsApp ordenado. Vos confirmás precio y demora.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Cómo arrancamos -->
+    <section id="arranque" class="band" aria-labelledby="t-arranque">
+      <div class="wrap">
+        <h2 id="t-arranque" class="h2 revelar" data-i18n="arr.titulo">Tu link andando en 48 horas</h2>
+        <p class="bajada revelar" data-i18n="arr.bajada">No tenés que aprender nada ni configurar un sistema. Vos me pasás la carta; yo te devuelvo el link listo.</p>
+        <ol class="pasos pasos--claro">
+          <li class="paso revelar" style="--i:0"><span class="paso__n" aria-hidden="true">1</span><h3 data-i18n="arr.1.t">Me pasás tu carta</h3><p data-i18n="arr.1.d">En la planilla que te doy, o una foto de la carta que ya tenés.</p></li>
+          <li class="paso revelar" style="--i:1"><span class="paso__n" aria-hidden="true">2</span><h3 data-i18n="arr.2.t">Te armo el link</h3><p data-i18n="arr.2.d">Con tu logo, tus colores y tus reglas: gustos, tamaños, combos.</p></li>
+          <li class="paso revelar" style="--i:2"><span class="paso__n" aria-hidden="true">3</span><h3 data-i18n="arr.3.t">Lo ponés en tu bienvenida</h3><p data-i18n="arr.3.d">Te dejo el mensaje automático de WhatsApp escrito. Desde ahí, los pedidos llegan armados.</p></li>
         </ol>
       </div>
     </section>
@@ -248,7 +298,7 @@
         <h2 id="t-planes" class="h2 revelar" data-i18n="planes.titulo">Planes</h2>
         <p class="bajada revelar" data-i18n="planes.bajada">Pago único de instalación. Sin comisiones por pedido.</p>
         <p class="moneda revelar" id="moneda" hidden data-i18n="moneda.ars">Precios en pesos argentinos.</p>
-        <div class="planes">
+        <div class="planes planes--dos">
           <article class="plan revelar" style="--i:0" aria-labelledby="t-plan1">
             <h3 id="t-plan1" data-i18n="plan1.t">Sin precios</h3>
             <p class="plan__desc" data-i18n="plan1.d">El cliente arma el pedido y vos le confirmás el precio por WhatsApp.</p>
@@ -278,22 +328,9 @@
             </ul>
             <a class="btn btn--negro" href="https://wa.me/5491156448492?text=Hola%2C%20Mapa.%20Me%20interesa%20el%20plan%20con%20precios%20de%20Pedido%20x%20link." target="_blank" rel="noopener" data-i18n="plan2.cta">Quiero el plan con precios</a>
           </article>
-          <article class="plan plan--panel revelar" style="--i:2" aria-labelledby="t-plan3">
-            <h3 id="t-plan3" data-i18n="plan3.t">Con panel</h3>
-            <p class="plan__desc" data-i18n="plan3.d">Para locales que quieren manejar la carta en el día a día y ver qué se pide.</p>
-            <p class="plan__precio"><strong data-i18n="plan3.precio">A cotizar</strong></p>
-            <p class="plan__nota" data-i18n="plan3.nota">Según tu carta y tus sucursales</p>
-            <ul>
-              <li data-i18n="plan3.1">Todo lo del plan con precios</li>
-              <li data-i18n="plan3.2">Panel para marcar productos agotados desde el celular</li>
-              <li data-i18n="plan3.3">Estadísticas: pedidos enviados y lo más pedido</li>
-              <li data-i18n="plan3.4">Visitas a tu carta</li>
-            </ul>
-            <a class="btn btn--lima" href="https://wa.me/5491156448492?text=Hola%2C%20Mapa.%20Quiero%20cotizar%20el%20plan%20con%20panel%20de%20Pedido%20x%20link." target="_blank" rel="noopener" data-i18n="plan3.cta">Pedir cotización</a>
-          </article>
         </div>
         <p class="nota revelar" id="nota-mail"><span aria-hidden="true">* </span><span data-i18n="nota.mail">Cómo se actualizan los precios: cambiás los precios en tu planilla de Excel y la mandás por mail a la dirección que te damos. Te llega una respuesta con lo que cambió y un link para ver la web con los precios nuevos. Si está todo bien, tocás "Publicar"; hasta entonces, la web sigue igual. Si querés subir todo por igual, alcanza con poner el porcentaje en la planilla.</span></p>
-        <p class="extras revelar"><b data-i18n="extras.t">Extras, a cotizar:</b> <span data-i18n="extras.d">productos nuevos en la carta, cambios de estructura, segunda sucursal.</span></p>
+        <p class="extras revelar"><b data-i18n="extras.t">Extras, a cotizar:</b> <span data-i18n="extras.d">productos nuevos en la carta, cambios de estructura, segunda sucursal, panel para marcar productos agotados y estadísticas de pedidos.</span></p>
       </div>
     </section>
 
