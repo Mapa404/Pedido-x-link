@@ -64,7 +64,6 @@ window.TEXTOS = {
     "rub.3.t": "Burger joints",
     "rub.4.t": "Sushi",
     "rub.5.t": "Takeout and rotisserie",
-    "rub.6.t": "Empanadas",
     "rub.7.t": "Grills",
 
     "como.titulo": "How it works",
