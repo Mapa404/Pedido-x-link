@@ -303,12 +303,12 @@ a:hover { color: var(--tinta); }
   @keyframes aparecer-lima { from { transform: rotate(-28deg) scaleX(.3); opacity: 0; } }
 
   /* Manchas que flotan (se mueve con translate para no pisar la rotación) */
-  .blob--azul { animation-name: aparecer, flotar-a; animation-duration: .9s, 9s; animation-timing-function: ease, ease-in-out; animation-delay: .05s, 0s; animation-iteration-count: 1, infinite; animation-direction: normal, alternate; animation-fill-mode: both, none; }
-  .blob--lima { animation-name: aparecer-lima, flotar-b; animation-duration: .9s, 7s; animation-timing-function: ease, ease-in-out; animation-delay: .3s, 0s; animation-iteration-count: 1, infinite; animation-direction: normal, alternate; animation-fill-mode: both, none; }
+  .blob--azul { animation-name: aparecer, flotar-a; animation-duration: .9s, 7s; animation-timing-function: ease, ease-in-out; animation-delay: .05s, 0s; animation-iteration-count: 1, infinite; animation-direction: normal, alternate; animation-fill-mode: both, none; }
+  .blob--lima { animation-name: aparecer-lima, flotar-b; animation-duration: .9s, 5.5s; animation-timing-function: ease, ease-in-out; animation-delay: .3s, 0s; animation-iteration-count: 1, infinite; animation-direction: normal, alternate; animation-fill-mode: both, none; }
   .js .blob--izq, .blob--izq { animation: flotar-b 10s ease-in-out infinite alternate; }
   .js .blob--izq-lima, .blob--izq-lima { animation: flotar-a 8s ease-in-out infinite alternate; }
-  @keyframes flotar-a { 0% { translate: 0 0; } 50% { translate: 14px -20px; } 100% { translate: -10px 12px; } }
-  @keyframes flotar-b { 0% { translate: 0 0; } 50% { translate: -18px 14px; } 100% { translate: 12px -16px; } }
+  @keyframes flotar-a { 0% { translate: 0 0; scale: 1; } 50% { translate: 34px -44px; scale: 1.04; } 100% { translate: -26px 30px; scale: .97; } }
+  @keyframes flotar-b { 0% { translate: 0 0; } 50% { translate: -40px 32px; } 100% { translate: 30px -36px; } }
 
   /* Aparición al scrollear */
   .js .revelar { opacity: 0; transform: translateY(22px); transition: opacity .6s ease, transform .6s ease; transition-delay: calc(var(--i, 0) * 80ms); }
