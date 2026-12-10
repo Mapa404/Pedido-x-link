@@ -84,7 +84,7 @@ a:hover { color: var(--tinta); }
 .hero__bajada { margin-top: 20px; max-width: 480px; color: var(--tinta-2); font-size: 18px; }
 
 /* Manchas de color detrás del teléfono */
-.blob { position: absolute; pointer-events: none; }
+.blob { position: absolute; z-index: 0; pointer-events: none; }
 .blob--azul { width: min(560px, 56vw); aspect-ratio: 1; right: max(-160px, -12vw); top: 20px; border-radius: 50%; background: var(--azul); }
 .blob--lima { width: min(400px, 40vw); height: 130px; right: min(260px, 22vw); bottom: 70px; border-radius: var(--pill); background: var(--lima); transform: rotate(-28deg); }
 
@@ -115,10 +115,10 @@ a:hover { color: var(--tinta); }
 
 /* ---------- Secciones ---------- */
 .sec { padding: clamp(20px, 3vw, 32px) var(--pad); }
-.sec--ultima { position: relative; overflow: hidden; padding-top: clamp(64px, 8vw, 120px); padding-bottom: clamp(72px, 9vw, 140px); }
+.sec--ultima { position: relative; clip-path: inset(-240px 0 0 0); padding-top: clamp(64px, 8vw, 120px); padding-bottom: clamp(72px, 9vw, 140px); }
 .sec--ultima .cierre { z-index: 1; }
 .blob--izq { top: auto; right: auto; left: max(-260px, -20vw); bottom: -200px; width: min(560px, 56vw); }
-.blob--izq-lima { right: auto; bottom: auto; left: min(200px, 16vw); top: 70px; transform: rotate(28deg); }
+.blob--izq-lima { right: auto; bottom: auto; left: min(200px, 16vw); top: 30px; transform: rotate(28deg); }
 .panel { border-radius: var(--radio); padding: clamp(28px, 4.5vw, 56px); }
 .panel--papel { background: var(--papel); }
 .panel--tinta { background: var(--tinta); color: #fff; }
@@ -224,9 +224,10 @@ a:hover { color: var(--tinta); }
 .cierre__curva { position: absolute; right: -120px; top: -160px; width: 420px; height: 420px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .22); }
 
 /* Pie */
-.pie { padding: 24px var(--pad) 36px; border-top: 1px solid var(--linea); }
-.pie__wa { font-weight: 600; text-decoration: none; padding: 10px 0; }
-.pie__wa:hover { text-decoration: underline; }
+.pie { position: relative; z-index: 1; background: #fff; padding: 24px var(--pad) 36px; border-top: 1px solid var(--linea); }
+.pie__wa { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; text-decoration: none; padding: 6px 16px 6px 6px; border: 1px solid var(--linea); border-radius: var(--pill); transition: border-color .2s ease, background-color .2s ease; }
+.pie__wa:hover { color: var(--azul); border-color: #25D366; background: #F1FBF4; }
+.pie__wa-ico { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #1FA855; }
 .pie__fila { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; color: var(--tinta-3); font-size: 14px; }
 
 /* ---------- Pantallas medianas y chicas ---------- */
