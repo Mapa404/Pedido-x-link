@@ -150,7 +150,8 @@ a:hover { color: var(--tinta); }
 #como .h2, #planes .h2 { margin-top: clamp(24px, 3vw, 40px); }
 
 /* Problema (panel oscuro) */
-.problema { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); gap: 56px; align-items: center; }
+.problema { display: grid; grid-template-columns: minmax(0, 330px) minmax(0, 1fr); gap: 64px; align-items: center; }
+.problema__chat { order: -1; }
 .problema__dato { margin-top: 18px; font-size: 19px; line-height: 1.35; color: #DCE2F5; }
 .problema__dato b { display: inline-block; background: var(--lima); color: var(--tinta); padding: 1px 10px; border-radius: var(--pill); font-weight: 800; }
 .ad__lista { list-style: none; margin: 20px 0; padding: 0; display: grid; gap: 8px; color: #C9D1EA; font-size: 15.5px; }
@@ -158,7 +159,11 @@ a:hover { color: var(--tinta); }
 .ad__lista li::before { content: ""; position: absolute; left: 0; top: .7em; width: 12px; height: 2px; background: #6E789A; }
 .problema__cierre { font-weight: 600; color: #fff; max-width: 520px; }
 .problema__chat { justify-self: center; width: 100%; max-width: 320px; }
-.problema__chat .chat--mini { transform: rotate(2.5deg); }
+.telefono--chico { max-width: 320px; padding: 8px; border-radius: 36px; box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .16), 0 24px 50px rgba(0, 0, 0, .4); transform: rotate(-2deg); }
+.telefono--chico .chat--mini { border-radius: 28px; box-shadow: none; }
+.telefono--chico .chat__estado { padding: 10px 20px 2px; font-size: 12px; }
+.telefono--chico .chat__isla { width: 70px; height: 20px; }
+.telefono--chico .chat__top { padding-top: 6px; }
 .chat--mini { border-radius: 22px; box-shadow: 0 20px 40px rgba(0, 0, 0, .35); }
 .chat--gris .chat__top { background: #565F80; padding: 10px 14px; }
 .chat--mini .chat__avatar { width: 28px; height: 28px; font-size: 11px; }
@@ -278,7 +283,8 @@ a:hover { color: var(--tinta); }
   .mini:nth-child(1) { rotate: -3deg; translate: none; }
   .mini:nth-child(2) { rotate: 2deg; translate: none; }
   .mini:nth-child(3) { rotate: -2deg; translate: none; }
-  .problema__chat .chat--mini { transform: none; }
+  .problema__chat { order: 0; }
+  .telefono--chico { transform: none; }
 }
 @media (max-width: 520px) { .checks { grid-template-columns: 1fr; } .rubros__lista { grid-template-columns: 1fr; } }
 
