@@ -66,7 +66,6 @@ window.TEXTOS = {
     "rub.5.t": "Takeout and rotisserie",
     "rub.6.t": "Empanadas",
     "rub.7.t": "Grills",
-    "rub.8.t": "Cafés and bakeries",
 
     "como.titulo": "How it works",
     "como.1.t": "They message you on WhatsApp",
