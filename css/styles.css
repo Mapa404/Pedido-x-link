@@ -140,7 +140,10 @@ a:hover { color: var(--tinta); }
 .plan__precio small { font-size: 16px; }
 .plan__precio strong { font-weight: 900; font-size: 50px; letter-spacing: -0.03em; white-space: nowrap; }
 .plan__nota { margin-top: 8px; color: var(--tinta-3); font-size: 15.5px; }
-.plan ul { margin: 24px 0 0; padding: 0 0 0 20px; display: grid; gap: 8px; flex: 1; font-size: 16.5px; }
+.plan ul { margin: 24px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; align-content: start; flex: 1; font-size: 16.5px; }
+.plan li { position: relative; padding-left: 30px; line-height: 1.45; }
+.plan li::before { content: ""; position: absolute; left: 0; top: .12em; width: 20px; height: 20px; border-radius: 50%; background: var(--celeste) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 12.5 4 4 8-9' fill='none' stroke='%232346F5' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat; }
+.plan--destacado li::before, .plan--panel li::before { background-color: var(--lima); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 12.5 4 4 8-9' fill='none' stroke='%230E1530' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
 .plan .btn { margin-top: 28px; }
 .plan__badge { position: absolute; top: -14px; right: 28px; background: var(--lima); color: var(--tinta); font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: var(--pill); }
 .nota { margin-top: 28px; max-width: 760px; color: var(--tinta-2); font-size: 15px; line-height: 1.55; }
@@ -167,7 +170,9 @@ a:hover { color: var(--tinta); }
 .chat--gris .chat__cuerpo, .ad .chat__cuerpo { gap: 8px; }
 .ad .burbuja { font-size: 14px; padding: 8px 12px; }
 .pasos--claro .paso { background: var(--papel); }
-.planes--dos { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); max-width: 860px; }
+.planes--dos { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); max-width: 860px; margin-inline: auto; }
+.planes-sec .h2, .planes-sec .bajada, .planes-sec .moneda { text-align: center; margin-inline: auto; }
+.planes-sec .extras { margin-top: 28px; max-width: 860px; margin-inline: auto; text-align: center; }
 @media (max-width: 760px) { .ad { grid-template-columns: 1fr; } }
 .extras { margin-top: 16px; color: var(--tinta-2); font-size: 16px; }
 .extras b { color: var(--tinta); }

@@ -256,22 +256,6 @@
       </div>
     </section>
 
-    <!-- Precios por mail -->
-    <section class="band" style="padding-top: 0" aria-labelledby="t-mail">
-      <div class="wrap mail revelar">
-        <div class="mail__txt">
-          <p class="etiqueta" data-i18n="mail.eti">Plan con precios</p>
-          <h2 id="t-mail" class="h2 h2--md" data-i18n="mail.titulo">¿Subieron los precios? Mandás un mail y listo.</h2>
-          <p data-i18n="mail.texto">Actualizás tu planilla de precios, la mandás por mail y te llega un resumen con los cambios y un link para revisar. Hasta que no tocás "Publicar", la web no cambia. Para aumentos parejos alcanza con poner un porcentaje.</p>
-        </div>
-        <ol class="mail__pasos">
-          <li><span aria-hidden="true">1</span><b data-i18n="mail.1" style="font-weight:400">Cambiás los precios en el Excel</b></li>
-          <li><span aria-hidden="true">2</span><b data-i18n="mail.2" style="font-weight:400">Lo mandás adjunto por mail</b></li>
-          <li><span aria-hidden="true">3</span><b data-i18n="mail.3" style="font-weight:400">Revisás el resumen y publicás</b></li>
-        </ol>
-      </div>
-    </section>
-
     <!-- Extensión Copialo X Link -->
     <section id="copialo" class="band" aria-labelledby="t-copialo">
       <div class="wrap copialo">
@@ -293,7 +277,7 @@
     </section>
 
     <!-- Planes -->
-    <section id="planes" class="band band--papel" aria-labelledby="t-planes">
+    <section id="planes" class="band band--papel planes-sec" aria-labelledby="t-planes">
       <div class="wrap">
         <h2 id="t-planes" class="h2 revelar" data-i18n="planes.titulo">Planes</h2>
         <p class="bajada revelar" data-i18n="planes.bajada">Pago único de instalación. Sin comisiones por pedido.</p>
@@ -321,15 +305,14 @@
             <p class="plan__precio"><small data-i18n="desde">Desde</small> <strong class="monto" data-ars="$200.000">USD 200</strong></p>
             <p class="plan__nota" data-i18n-html="plan2.nota">Instalación + abono desde <span class="monto" data-ars="$12.500">USD 10</span> por mes</p>
             <ul>
-              <li data-i18n="plan2.1">Todo lo del plan sin precios</li>
+              <li data-i18n="plan2.1">Todo lo del plan anterior</li>
               <li data-i18n="plan2.2">Precios y total estimado en la web</li>
-              <li aria-describedby="nota-mail"><span data-i18n="plan2.3">Actualización de precios por mail</span><span aria-hidden="true">*</span></li>
+              <li data-i18n="plan2.3">Actualización de precios cuando cambian</li>
               <li data-i18n="plan2.4">Revisión antes de publicar</li>
             </ul>
             <a class="btn btn--negro" href="https://wa.me/5491156448492?text=Hola%2C%20Mapa.%20Me%20interesa%20el%20plan%20con%20precios%20de%20Pedido%20x%20link." target="_blank" rel="noopener" data-i18n="plan2.cta">Quiero el plan con precios</a>
           </article>
         </div>
-        <p class="nota revelar" id="nota-mail"><span aria-hidden="true">* </span><span data-i18n="nota.mail">Cómo se actualizan los precios: cambiás los precios en tu planilla de Excel y la mandás por mail a la dirección que te damos. Te llega una respuesta con lo que cambió y un link para ver la web con los precios nuevos. Si está todo bien, tocás "Publicar"; hasta entonces, la web sigue igual. Si querés subir todo por igual, alcanza con poner el porcentaje en la planilla.</span></p>
         <p class="extras revelar"><b data-i18n="extras.t">Extras, a cotizar:</b> <span data-i18n="extras.d">productos nuevos en la carta, cambios de estructura, segunda sucursal, panel para marcar productos agotados y estadísticas de pedidos.</span></p>
       </div>
     </section>
@@ -352,7 +335,7 @@
         <h2 id="t-faq" class="h2 h2--md revelar" data-i18n="faq.titulo">Preguntas frecuentes</h2>
         <details class="revelar"><summary><span data-i18n="faq.1.q">¿Sirve para mi rubro?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.1.a">Sirve para cualquier local que tome pedidos de comida: la carta se arma con tus productos y con las opciones que tu cliente tiene que elegir.</p></details>
         <details class="revelar"><summary><span data-i18n="faq.2.q">¿Necesito WhatsApp Business?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.2.a">Funciona con cualquier WhatsApp. Con WhatsApp Business podés configurar el mensaje automático de bienvenida con el link a tu carta, y te dejo el texto listo.</p></details>
-        <details class="revelar"><summary><span data-i18n="faq.3.q">¿Cobran comisión por pedido?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.3.a">No. Pagás la instalación una vez y, si elegís el plan con precios, un abono chico que cubre la actualización de precios por mail. El servidor lo ponés vos; si no tenés uno, se cotiza aparte.</p></details>
+        <details class="revelar"><summary><span data-i18n="faq.3.q">¿Cobran comisión por pedido?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.3.a">No. Pagás la instalación una vez y, si elegís el plan con precios, un abono chico que cubre la actualización de precios. El servidor lo ponés vos; si no tenés uno, se cotiza aparte.</p></details>
         <details class="revelar"><summary><span data-i18n="faq.4.q">¿Qué pasa si cambio la carta?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.4.a">Los precios los actualizás vos con el plan con precios. Sumar platos nuevos o cambiar la estructura se cotiza aparte.</p></details>
         <details class="revelar"><summary><span data-i18n="faq.5.q">¿Dónde queda publicada?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.5.a">En tu propio dominio o en un subdominio, por ejemplo tulocal.com.ar/pedidos.</p></details>
         <details class="revelar"><summary><span data-i18n="faq.6.q">¿Cuánto tarda en estar lista?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.6.a">Depende del tamaño de tu carta. Te paso el plazo junto con el presupuesto.</p></details>
