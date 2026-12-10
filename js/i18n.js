@@ -196,6 +196,7 @@ window.TEXTOS = {
 
     "pie.contacto": "Contact:",
     "pie.desc": "orders reach you ready on WhatsApp",
+    "pie.wa": "Message on WhatsApp",
     "pie.firma": "Designed by"
   }
 };
