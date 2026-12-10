@@ -59,6 +59,12 @@ window.TEXTOS = {
     "prob.3.d": "The order is yours and so is the customer. No middleman charging on every sale.",
 
     "rub.sub": "The site follows the way people order in your kind of place.",
+    "rub.1.d": "Whole, half or by quarters, small or large, with fainá and suggested drinks.",
+    "rub.5.d": "Daily specials, sides to choose, portions by weight and a lunch menu.",
+    "rub.3.d": "Single, double or triple, extra cheddar and bacon, fries and sauces.",
+    "rub.4.d": "Combos of 15, 30 or 45 pieces, special rolls, soy sauce and chopsticks.",
+    "rub.2.d": "Tubs of ¼, ½ and 1 kg with exactly the flavors they want, cones and dips.",
+    "rub.7.d": "Grill platters to share, doneness, offal cuts and salads.",
     "rub.titulo": "For everything people order to eat",
     "rub.1.t": "Pizzerias",
     "rub.2.t": "Ice cream shops",
