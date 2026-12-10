@@ -84,10 +84,12 @@
       <a class="marca" href="#inicio" aria-label="Pedido por link, inicio" data-i18n-aria="marca.aria">
         <span class="marca__pedi">pedido</span><span class="marca__x" aria-hidden="true">x</span><span class="marca__link">link</span>
       </a>
+      <div class="top__menu solo-ancho">
+        <a href="#como" data-i18n="nav.como">Cómo funciona</a>
+        <a href="#incluye" data-i18n="nav.incluye">Qué incluye</a>
+        <a href="#planes" data-i18n="nav.planes">Planes</a>
+      </div>
       <div class="top__links">
-        <a class="solo-ancho" href="#como" data-i18n="nav.como">Cómo funciona</a>
-        <a class="solo-ancho" href="#incluye" data-i18n="nav.incluye">Qué incluye</a>
-        <a class="solo-ancho" href="#planes" data-i18n="nav.planes">Planes</a>
         <div class="idioma" role="group" aria-label="Idioma" data-i18n-aria="lang.group">
           <button type="button" data-lang="es" aria-pressed="true" aria-label="Ver en español" data-i18n-aria="lang.es"><span aria-hidden="true">ES</span></button>
           <button type="button" data-lang="en" aria-pressed="false" aria-label="Ver en inglés" data-i18n-aria="lang.en"><span aria-hidden="true">EN</span></button>
@@ -99,7 +101,9 @@
 
   <main id="main" tabindex="-1">
     <!-- Portada -->
-    <section id="inicio" class="hero band--papel" aria-labelledby="t-hero">
+    <section id="inicio" class="hero" aria-labelledby="t-hero">
+      <div class="blob blob--azul" aria-hidden="true"></div>
+      <div class="blob blob--lima" aria-hidden="true"></div>
       <div class="wrap hero__grid">
         <div class="hero__txt">
           <p class="etiqueta">
@@ -107,16 +111,13 @@
             <span aria-hidden="true"><span data-i18n="hero.etiqueta.pre">Pedidos por WhatsApp para</span> <span class="rota"><span class="rota__palabra" id="rota">locales de comida</span></span></span>
           </p>
           <h1 id="t-hero" data-i18n-html="hero.titulo">Tus clientes arman el pedido. <em>A vos te llega listo</em> por WhatsApp.</h1>
-          <p class="hero__bajada" data-i18n="hero.bajada">Una web con tu carta y tu marca donde eligen todo, desde la pizza mitad y mitad hasta el kilo de helado con cuatro sabores, y te mandan el pedido ordenado. Sin audios, sin idas y vueltas, sin comisiones por pedido.</p>
+          <p class="hero__bajada" data-i18n="hero.bajada">Una web con tu carta donde eligen todo y te mandan el pedido ordenado. Sin audios, sin idas y vueltas, sin comisiones.</p>
           <div class="btns">
             <a class="btn btn--azul" href="https://order-to-whatsapp.vercel.app" target="_blank" rel="noopener" data-i18n="hero.demo">Probar la demo en vivo</a>
-            <a class="btn btn--borde" href="#planes" data-i18n="hero.planes">Ver planes</a>
+            <a class="enlace" href="#planes"><span data-i18n="hero.planes">Ver planes</span> <span aria-hidden="true">→</span></a>
           </div>
         </div>
-
-        <div class="chat-zona">
-          <div class="disco disco--azul" aria-hidden="true"></div>
-          <div class="disco disco--lima" aria-hidden="true"></div>
+        <div class="telefono">
           <figure class="chat" role="img" aria-label="Ejemplo de conversación: el cliente pide hacer un pedido, el local le pasa el link y el pedido llega armado, con una pizza gigante de tres gustos, una chica mitad y mitad, seis empanadas y una gaseosa" data-i18n-aria="hero.chat">
             <div class="chat__top">
               <span class="chat__avatar" aria-hidden="true">TL</span>
@@ -146,13 +147,22 @@
       </div>
     </section>
 
-    <!-- Problema: antes y después -->
-    <section class="band ad-sec" aria-labelledby="t-problema">
-      <div class="wrap">
-        <h2 id="t-problema" class="h2 h2--md revelar" data-i18n="ad.titulo">Así se toma un pedido hoy</h2>
-        <div class="ad">
-          <figure class="ad__col revelar" style="--i:0">
-                        <div class="chat chat--gris" role="img" aria-label="Ejemplo de un pedido tomado a mano: ocho mensajes entre el cliente y el local preguntando gustos, un audio y la dirección" data-i18n-aria="ad.antes.aria">
+    <!-- Problema -->
+    <section class="sec" aria-labelledby="t-problema">
+      <div class="wrap panel panel--tinta problema">
+        <div class="problema__txt revelar">
+          <h2 id="t-problema" class="h2" data-i18n="ad.titulo">Así se toma un pedido hoy</h2>
+          <p class="problema__dato"><b data-i18n="ad.dato.n">8 mensajes</b> <span data-i18n="ad.dato.t">para un solo pedido, y todavía falta el piso.</span></p>
+          <ul class="ad__lista">
+              <li data-i18n="ad.l1">Preguntas que ya responde la carta</li>
+              <li data-i18n="ad.l2">Audios que hay que escuchar dos veces</li>
+              <li data-i18n="ad.l3">Gustos y direcciones que llegan a medias</li>
+              <li data-i18n="ad.l4">Mientras tanto, la línea ocupada para el siguiente cliente</li>
+            </ul>
+          <p class="problema__cierre" data-i18n="ad.cierre">Con Pedido x link, ese primer contacto se resuelve con el link: el cliente arma todo solo y a vos te llega el pedido completo.</p>
+        </div>
+        <div class="problema__chat revelar" style="--i:1">
+          <div class="chat chat--gris chat--mini" role="img" aria-label="Ejemplo de un pedido tomado a mano: ocho mensajes entre el cliente y el local preguntando gustos, un audio y la dirección" data-i18n-aria="ad.antes.aria">
               <div class="chat__top"><span class="chat__avatar" aria-hidden="true">TL</span><span><b data-i18n="chat.local">Tu local</b><small data-i18n="chat.estado">en línea</small></span></div>
               <div class="chat__cuerpo">
                 <p class="burbuja burbuja--cliente" data-i18n="ad.a1">Hola, ¿hacen envíos?</p>
@@ -165,50 +175,27 @@
                 <p class="burbuja burbuja--cliente" data-i18n="ad.a11">Cabildo 1234</p>
               </div>
             </div>
-          </figure>
-          <div class="ad__txt revelar" style="--i:1">
-            <p class="ad__dato"><b data-i18n="ad.dato.n">8 mensajes</b> <span data-i18n="ad.dato.t">para un solo pedido, y todavía falta el piso.</span></p>
-            <ul class="ad__lista">
-              <li data-i18n="ad.l1">Preguntas que ya responde la carta</li>
-              <li data-i18n="ad.l2">Audios que hay que escuchar dos veces</li>
-              <li data-i18n="ad.l3">Gustos y direcciones que llegan a medias</li>
-              <li data-i18n="ad.l4">Mientras tanto, la línea ocupada para el siguiente cliente</li>
-            </ul>
-            <p class="ad__cierre" data-i18n="ad.cierre">Con Pedido x link, ese primer contacto se resuelve con el link: el cliente arma todo solo y a vos te llega el pedido completo.</p>
-          </div>
         </div>
       </div>
     </section>
 
     <!-- Cómo funciona -->
-    <section id="como" class="band band--azul band--corta" aria-labelledby="t-como">
+    <section id="como" class="sec" aria-labelledby="t-como">
       <div class="wrap">
         <h2 id="t-como" class="h2 revelar" data-i18n="como.titulo">Cómo funciona</h2>
-        <ol class="pasos">
-          <li class="paso revelar" style="--i:0"><span class="paso__n" aria-hidden="true">1</span><h3 data-i18n="como.1.t">Te escriben por WhatsApp</h3><p data-i18n="como.1.d">Les llega solo un mensaje de bienvenida con el link a tu carta.</p></li>
-          <li class="paso revelar" style="--i:1"><span class="paso__n" aria-hidden="true">2</span><h3 data-i18n="como.2.t">Arman el pedido</h3><p data-i18n="como.2.d">Gustos, sabores, tamaños, combos y bebidas, con tu carta a la vista. Cargan su dirección y forma de pago.</p></li>
-          <li class="paso revelar" style="--i:2"><span class="paso__n" aria-hidden="true">3</span><h3 data-i18n="como.3.t">Te llega listo</h3><p data-i18n="como.3.d">El pedido entra a tu WhatsApp ordenado. Vos confirmás precio y demora.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Cómo arrancamos -->
-    <section id="arranque" class="band band--corta" aria-labelledby="t-arranque">
-      <div class="wrap">
-        <h2 id="t-arranque" class="h2 h2--md revelar" data-i18n="arr.titulo">Tu link andando en 48 horas</h2>
-        <ol class="fila">
-          <li class="fila__item revelar" style="--i:0"><span class="fila__n" aria-hidden="true">1</span><h3 data-i18n="arr.1.t">Me pasás tu carta</h3><p data-i18n="arr.1.d">En el formato que la tengas: una planilla, una foto, un PDF.</p></li>
-          <li class="fila__item revelar" style="--i:1"><span class="fila__n" aria-hidden="true">2</span><h3 data-i18n="arr.2.t">Te armo el link</h3><p data-i18n="arr.2.d">Con tu logo, tus colores y tus reglas: gustos, tamaños, combos.</p></li>
-          <li class="fila__item revelar" style="--i:2"><span class="fila__n" aria-hidden="true">3</span><h3 data-i18n="arr.3.t">Lo ponés en tu bienvenida</h3><p data-i18n="arr.3.d">Te dejo el mensaje automático de WhatsApp escrito. Desde ahí, los pedidos llegan armados.</p></li>
+        <ol class="icofila">
+          <li class="icofila__item revelar" style="--i:0"><svg class="ico" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10.5H10l-4.5 3.5V16H4z"/><path d="M8 10h8M8 13h5"/></g></svg><h3 data-i18n="como.1.t">Te escriben por WhatsApp</h3><p data-i18n="como.1.d">Les llega solo un mensaje de bienvenida con el link a tu carta.</p></li>
+          <li class="icofila__item revelar" style="--i:1"><svg class="ico" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3.5" width="16" height="17" rx="2.5"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></g></svg><h3 data-i18n="como.2.t">Arman el pedido</h3><p data-i18n="como.2.d">Gustos, sabores, tamaños, combos y bebidas, con tu carta a la vista. Cargan su dirección y forma de pago.</p></li>
+          <li class="icofila__item revelar" style="--i:2"><svg class="ico" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.2 12.3 2.6 2.6 5-5.4"/></g></svg><h3 data-i18n="como.3.t">Te llega listo</h3><p data-i18n="como.3.d">El pedido entra a tu WhatsApp ordenado. Vos confirmás precio y demora.</p></li>
         </ol>
       </div>
     </section>
 
     <!-- Qué incluye -->
-    <section id="incluye" class="band band--corta" aria-labelledby="t-incluye">
-      <div class="wrap dos">
+    <section id="incluye" class="sec" aria-labelledby="t-incluye">
+      <div class="wrap panel panel--papel dos">
         <div class="revelar">
-          <h2 id="t-incluye" class="h2 h2--md" data-i18n="inc.titulo">Qué incluye</h2>
+          <h2 id="t-incluye" class="h2" data-i18n="inc.titulo">Qué incluye</h2>
           <p class="bajada" data-i18n="inc.bajada">Hecha a medida con tu carta, tus colores y tu logo. Pensada primero para el celular, que es desde donde pide tu cliente.</p>
         </div>
         <ul class="checks revelar" style="--i:1">
@@ -225,16 +212,40 @@
       </div>
     </section>
 
+    <!-- Cómo arrancamos -->
+    <section id="arranque" class="sec" aria-labelledby="t-arranque">
+      <div class="wrap panel panel--azul arranque">
+        <div class="arranque__txt revelar">
+          <h2 id="t-arranque" class="h2" data-i18n="arr.titulo">Tu link andando en 48 horas</h2>
+          <p data-i18n="arr.bajada">No tenés que aprender nada ni configurar un sistema.</p>
+        </div>
+        <ol class="minis">
+          <li class="mini revelar" style="--i:0"><span class="mini__n" aria-hidden="true">1</span><h3 data-i18n="arr.1.t">Me pasás tu carta</h3><p data-i18n="arr.1.d">En el formato que la tengas: una planilla, una foto, un PDF.</p></li>
+          <li class="mini revelar" style="--i:1"><span class="mini__n" aria-hidden="true">2</span><h3 data-i18n="arr.2.t">Te armo el link</h3><p data-i18n="arr.2.d">Con tu logo, tus colores y tus reglas: gustos, tamaños, combos.</p></li>
+          <li class="mini revelar" style="--i:2"><span class="mini__n" aria-hidden="true">3</span><h3 data-i18n="arr.3.t">Lo ponés en tu bienvenida</h3><p data-i18n="arr.3.d">Te dejo el mensaje automático de WhatsApp escrito. Desde ahí, los pedidos llegan armados.</p></li>
+        </ol>
+      </div>
+    </section>
+
     <!-- Rubros -->
-    <section class="band band--corta franja-sec" aria-labelledby="t-rubros">
-      <div class="wrap franja revelar">
-        <h2 id="t-rubros" class="h3-sec" data-i18n="rub.titulo">Para todo lo que se pide de comer</h2>
-        <ul class="pills"><li data-i18n="rub.1.t">Pizzerías</li><li data-i18n="rub.2.t">Heladerías</li><li data-i18n="rub.3.t">Hamburgueserías</li><li data-i18n="rub.4.t">Sushi</li><li data-i18n="rub.5.t">Rotiserías</li><li data-i18n="rub.6.t">Empanadas</li><li data-i18n="rub.7.t">Parrillas</li><li data-i18n="rub.8.t">Cafeterías y panaderías</li></ul>
+    <section class="sec" aria-labelledby="t-rubros">
+      <div class="wrap panel panel--borde rubros revelar">
+        <h2 id="t-rubros" class="h2 h2--chico" data-i18n="rub.titulo">Para todo lo que se pide de comer</h2>
+        <ul class="rubros__lista">
+          <li data-i18n="rub.1.t">Pizzerías</li>
+          <li data-i18n="rub.2.t">Heladerías</li>
+          <li data-i18n="rub.3.t">Hamburgueserías</li>
+          <li data-i18n="rub.4.t">Sushi</li>
+          <li data-i18n="rub.5.t">Rotiserías</li>
+          <li data-i18n="rub.6.t">Empanadas</li>
+          <li data-i18n="rub.7.t">Parrillas</li>
+          <li data-i18n="rub.8.t">Cafeterías y panaderías</li>
+        </ul>
       </div>
     </section>
 
     <!-- Planes -->
-    <section id="planes" class="band band--papel planes-sec" aria-labelledby="t-planes">
+    <section id="planes" class="sec planes-sec" aria-labelledby="t-planes">
       <div class="wrap">
         <h2 id="t-planes" class="h2 revelar" data-i18n="planes.titulo">Planes</h2>
         <p class="bajada revelar" data-i18n="planes.bajada">Pago único de instalación. Sin comisiones por pedido.</p>
@@ -271,25 +282,14 @@
           </article>
         </div>
         <p class="extras revelar"><b data-i18n="extras.t">Extras, a cotizar:</b> <span data-i18n="extras.d">productos nuevos en la carta, cambios de estructura, segunda sucursal, panel para marcar productos agotados y estadísticas de pedidos.</span></p>
-      </div>
-    </section>
-
-    <!-- Caso -->
-    <section class="band" style="padding-bottom: 0" aria-labelledby="t-caso">
-      <div class="wrap caso revelar">
-        <div>
-          <p class="caso__eti" data-i18n="caso.eti">Primer cliente</p>
-          <h2 id="t-caso" class="h2 h2--md" data-i18n="caso.t">Pizzería</h2>
-          <p data-i18n="caso.d">Carta completa con pizzas de hasta 4 gustos, promos de mediodía y noche, bebidas por tamaño y versión en inglés.</p>
-        </div>
-        <a class="btn btn--azul" href="https://order-to-whatsapp.vercel.app" target="_blank" rel="noopener" data-i18n="caso.cta">Ver la web en vivo</a>
+      
       </div>
     </section>
 
     <!-- Preguntas -->
-    <section class="band" aria-labelledby="t-faq">
+    <section class="sec" aria-labelledby="t-faq">
       <div class="faq">
-        <h2 id="t-faq" class="h2 h2--md revelar" data-i18n="faq.titulo">Preguntas frecuentes</h2>
+        <h2 id="t-faq" class="h2 revelar" data-i18n="faq.titulo">Preguntas frecuentes</h2>
         <details class="revelar"><summary><span data-i18n="faq.1.q">¿Sirve para mi rubro?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.1.a">Sirve para cualquier local que tome pedidos de comida: la carta se arma con tus productos y con las opciones que tu cliente tiene que elegir.</p></details>
         <details class="revelar"><summary><span data-i18n="faq.2.q">¿Necesito WhatsApp Business?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.2.a">Funciona con cualquier WhatsApp. Con WhatsApp Business podés configurar el mensaje automático de bienvenida con el link a tu carta, y te dejo el texto listo.</p></details>
         <details class="revelar"><summary><span data-i18n="faq.3.q">¿Cobran comisión por pedido?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.3.a">No. Pagás la instalación una vez y, si elegís el plan con precios, un monto chico cada vez que cambiás los precios. El servidor lo ponés vos; si no tenés uno, se cotiza aparte.</p></details>
@@ -299,15 +299,31 @@
       </div>
     </section>
 
+    <!-- Cierre -->
+    <section class="sec sec--ultima" aria-labelledby="t-cierre">
+      <div class="wrap panel panel--azul cierre revelar">
+        <div>
+          <p class="etiqueta" data-i18n="caso.eti">Primer cliente</p>
+          <h2 id="t-cierre" class="h2" data-i18n="cierre.t">Probala como si fueras tu cliente</h2>
+          <p data-i18n="cierre.d">Una pizzería real, con pizzas de hasta 4 gustos, promos y versión en inglés.</p>
+        </div>
+        <div class="cierre__btns">
+          <a class="btn btn--blanco" href="https://order-to-whatsapp.vercel.app" target="_blank" rel="noopener" data-i18n="caso.cta">Ver la web en vivo</a>
+          <a class="btn btn--lima" href="https://wa.me/5491156448492?text=Hola%2C%20Mapa.%20Quiero%20mi%20web%20de%20pedidos%20de%20Pedido%20x%20link." target="_blank" rel="noopener" data-i18n="nav.cta">Quiero el mío</a>
+        </div>
+        <span class="cierre__curva" aria-hidden="true"></span>
+      </div>
+    </section>
   </main>
 
   <footer class="pie">
-    <div class="wrap">
-      <span><b>Pedido x link</b> · <span data-i18n="pie.desc">el pedido te llega listo por WhatsApp</span></span>
-      <span class="pie__contacto"><span data-i18n="pie.contacto">Contacto:</span> <a href="https://wa.me/5491156448492" target="_blank" rel="noopener">WhatsApp 11 5644-8492</a> · <a href="mailto:mapabianchi@gmail.com">mapabianchi@gmail.com</a></span>
+    <div class="wrap pie__fila">
+      <a class="marca marca--chica" href="#inicio" aria-label="Pedido por link, inicio" data-i18n-aria="marca.aria"><span class="marca__pedi">pedido</span><span class="marca__x" aria-hidden="true">x</span><span class="marca__link">link</span></a>
+      <span class="pie__contacto"><a href="https://wa.me/5491156448492" target="_blank" rel="noopener">WhatsApp 11 5644-8492</a> · <a href="mailto:mapabianchi@gmail.com">mapabianchi@gmail.com</a></span>
       <span><span data-i18n="pie.firma">Diseñado por</span> <a href="https://mapabianchi.online" target="_blank" rel="noopener">Mapa Bianchi</a></span>
     </div>
   </footer>
+
 
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
