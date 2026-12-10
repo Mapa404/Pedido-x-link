@@ -225,6 +225,8 @@ a:hover { color: var(--tinta); }
 
 /* Pie */
 .pie { padding: 24px var(--pad) 36px; border-top: 1px solid var(--linea); }
+.pie__wa { font-weight: 600; text-decoration: none; padding: 10px 0; }
+.pie__wa:hover { text-decoration: underline; }
 .pie__fila { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; color: var(--tinta-3); font-size: 14px; }
 
 /* ---------- Pantallas medianas y chicas ---------- */
