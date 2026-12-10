@@ -166,7 +166,7 @@ window.TEXTOS = {
     "plan2.badge": "Recommended",
     "plan2.t": "With prices",
     "plan2.d": "Customers see prices and the total before sending.",
-    "plan2.nota": "Setup + <span class=\"monto\" data-ars=\"$24.000\">USD 20</span> per price update",
+    "plan2.nota": "Setup + <span class=\"monto\" data-ars=\"$24.000\">USD 20</span> for each price update",
     "plan2.1": "Everything in the previous plan",
     "plan2.2": "Prices and estimated total on the site",
     "plan2.3": "Price updates whenever they change",
