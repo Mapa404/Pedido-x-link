@@ -93,7 +93,9 @@ a:hover { color: var(--tinta); }
 .blob--lima { width: min(400px, 40vw); height: 130px; right: min(260px, 22vw); bottom: 70px; border-radius: var(--pill); background: var(--lima); transform: rotate(-28deg); }
 
 /* El teléfono con el chat */
-.telefono { position: relative; justify-self: center; width: 100%; max-width: 292px; padding: 10px; background: var(--tinta); border-radius: 40px; box-shadow: var(--sombra); }
+.telefono { position: relative; justify-self: center; width: 100%; max-width: 292px; padding: 10px; background: var(--tinta); border-radius: 40px; box-shadow: 0 30px 60px -10px rgba(14, 21, 48, .45), 0 12px 24px rgba(14, 21, 48, .18); }
+.hero .telefono { transform: rotate(7deg); }
+@media (max-width: 860px) { .hero .telefono { transform: rotate(4deg); } }
 .chat { position: relative; margin: 0; color: var(--tinta); background: var(--blanco); border-radius: 30px; overflow: hidden; }
 .chat__top { display: flex; align-items: center; gap: 10px; padding: 14px 16px 12px; background: var(--tinta); color: #fff; }
 .chat__top b { display: block; font-size: 15px; line-height: 1.2; }
