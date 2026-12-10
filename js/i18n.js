@@ -58,6 +58,7 @@ window.TEXTOS = {
     "prob.3.t": "No commissions",
     "prob.3.d": "The order is yours and so is the customer. No middleman charging on every sale.",
 
+    "rub.sub": "The site follows the way people order in your kind of place.",
     "rub.titulo": "For everything people order to eat",
     "rub.1.t": "Pizzerias",
     "rub.2.t": "Ice cream shops",
