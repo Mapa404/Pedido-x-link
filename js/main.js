@@ -93,3 +93,12 @@
   /* ---------- Inicio ---------- */
   aplicar(idioma);
 }
+
+/* Medición: cada clic en un elemento con data-evento se manda a Google Tag Manager
+   como el evento "clic_boton", con el nombre del botón y dónde está en la página. */
+document.addEventListener('click', (e) => {
+  const el = e.target.closest('[data-evento]');
+  if (!el) return;
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: 'clic_boton', boton: el.dataset.evento, ubicacion: el.dataset.ubicacion || '' });
+});
