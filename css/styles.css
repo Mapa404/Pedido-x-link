@@ -376,3 +376,10 @@ a:hover { color: var(--tinta); }
   @keyframes sale { to { opacity: 0; transform: translateY(-60%); } }
   @keyframes entra { from { opacity: 0; transform: translateY(60%); } }
 }
+
+/* Menú en celular: solo logo e idioma (YouTube está en el pie y "Quiero el mío" en el hero y el cierre) */
+@media (max-width: 600px) {
+  .top__nav { flex-wrap: nowrap; }
+  .top__yt, .top__links .btn { display: none; }
+  .marca { font-size: 19px; }
+}
