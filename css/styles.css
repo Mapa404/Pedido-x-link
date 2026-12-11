@@ -38,6 +38,7 @@ a:hover { color: var(--tinta); }
 .top { padding: 14px var(--pad); position: relative; z-index: 2; }
 .top__nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
 .marca { display: inline-flex; align-items: baseline; color: var(--tinta); text-decoration: none; font-weight: 800; font-size: 22px; letter-spacing: -0.03em; padding: 4px 0; }
+.marca__ico { align-self: center; flex: none; width: 1.45em; height: 1.45em; margin-right: .38em; }
 .marca__x { align-self: center; display: inline-grid; place-items: center; width: 1.05em; height: 1.05em; margin: 0 4px; border-radius: 7px; background: var(--lima); color: var(--tinta); font-size: 0.82em; line-height: 1; }
 .marca__link { color: var(--azul); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
 .marca:hover .marca__link { text-decoration-color: var(--lima); }
