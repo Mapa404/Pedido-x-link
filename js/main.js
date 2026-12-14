@@ -102,3 +102,38 @@ document.addEventListener('click', (e) => {
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({ event: 'clic_boton', boton: el.dataset.evento, ubicacion: el.dataset.ubicacion || '' });
 });
+
+/* Teléfonos que se inclinan y flotan con el scroll (como si los movieras con la mano) */
+{
+  const fonos = Array.from(document.querySelectorAll("[data-giro]"));
+  const quieto = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (fonos.length && !quieto.matches) {
+    const estado = fonos.map(() => ({ p: null }));
+    let corriendo = false;
+    const objetivo = (el) => {
+      const r = el.getBoundingClientRect();
+      const alto = window.innerHeight || 1;
+      // -1 cuando ya subió, 0 en el centro de la pantalla, 1 cuando todavía está abajo
+      return Math.max(-1, Math.min(1, ((r.top + r.height / 2) - alto / 2) / alto));
+    };
+    const pintar = () => {
+      let sigue = false;
+      const escala = window.innerWidth < 861 ? 0.5 : 1;
+      fonos.forEach((el, i) => {
+        const meta = objetivo(el);
+        const s = estado[i];
+        s.p = s.p === null ? meta : s.p + (meta - s.p) * 0.12;
+        if (Math.abs(meta - s.p) > 0.001) sigue = true;
+        const giro = parseFloat(el.dataset.giro) * s.p * escala;
+        el.style.rotate = giro.toFixed(2) + "deg";
+        el.style.translate = "0 " + (s.p * 46 * escala).toFixed(1) + "px";
+      });
+      corriendo = sigue;
+      if (sigue) requestAnimationFrame(pintar);
+    };
+    const arrancar = () => { if (!corriendo) { corriendo = true; requestAnimationFrame(pintar); } };
+    window.addEventListener("scroll", arrancar, { passive: true });
+    window.addEventListener("resize", arrancar);
+    arrancar();
+  }
+}
