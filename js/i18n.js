@@ -201,6 +201,7 @@ window.TEXTOS = {
     "yt.aria": "Tutorials on YouTube",
     "yt.nav": "Tutorials",
     "pie.wa": "Message on WhatsApp",
+    "pie.copy": "© 2026 · Pedido x link is developed by <a href=\"https://mapabianchi.online\" target=\"_blank\" rel=\"noopener\">Mapa Bianchi</a>, Communication graduate and UX designer.",
     "pie.firma": "Designed by"
   }
 };
