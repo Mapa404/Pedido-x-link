@@ -344,6 +344,9 @@ a:hover { color: var(--tinta); }
   /* El chat de "Así se toma un pedido hoy": los mensajes llegan de a uno */
   .js .problema__chat .burbuja { transition: opacity .3s ease, translate .35s cubic-bezier(.2, 1.3, .4, 1), scale .35s cubic-bezier(.2, 1.3, .4, 1); }
   .js .problema__chat:not(.visible) .burbuja { opacity: 0; translate: 0 12px; scale: .92; }
+  /* Mientras el teléfono viaja desde el hero, la conversación espera a que llegue */
+  .js .problema__chat.viaje { opacity: 1; transform: none; transition: none; }
+  .js .problema__chat.viaje:not(.llego) .burbuja { opacity: 0; translate: 0 12px; scale: .92; }
     .js .problema__chat.visible .burbuja:nth-child(1) { transition-delay: 0.20s; }
     .js .problema__chat.visible .burbuja:nth-child(2) { transition-delay: 0.46s; }
     .js .problema__chat.visible .burbuja:nth-child(3) { transition-delay: 0.72s; }

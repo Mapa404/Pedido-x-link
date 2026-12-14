@@ -103,37 +103,55 @@ document.addEventListener('click', (e) => {
   window.dataLayer.push({ event: 'clic_boton', boton: el.dataset.evento, ubicacion: el.dataset.ubicacion || '' });
 });
 
-/* Teléfonos que se inclinan y flotan con el scroll (como si los movieras con la mano) */
+/* Un solo teléfono que viaja del hero al bloque del problema y cambia de pantalla */
 {
-  const fonos = Array.from(document.querySelectorAll("[data-giro]"));
+  const origen = document.querySelector(".hero .telefono");
+  const destino = document.querySelector(".problema__chat .telefono");
+  const caja = document.querySelector(".problema__chat");
+  const escritorio = window.matchMedia("(min-width: 861px)");
   const quieto = window.matchMedia("(prefers-reduced-motion: reduce)");
-  if (fonos.length && !quieto.matches) {
-    const estado = fonos.map(() => ({ p: null }));
-    let corriendo = false;
-    const objetivo = (el) => {
-      const r = el.getBoundingClientRect();
-      const alto = window.innerHeight || 1;
-      // -1 cuando ya subió, 0 en el centro de la pantalla, 1 cuando todavía está abajo
-      return Math.max(-1, Math.min(1, ((r.top + r.height / 2) - alto / 2) / alto));
+  if (origen && destino && caja) {
+    const GIRO_A = 7, GIRO_B = -3;
+    let m = null, pedido = false;
+    const limpiar = () => {
+      [origen, destino].forEach((el) => { el.style.translate = el.style.rotate = el.style.scale = el.style.opacity = ""; });
+      caja.classList.remove("viaje", "llego");
     };
+    const centro = (el) => { const r = el.getBoundingClientRect(); return { x: r.left + r.width / 2 + scrollX, y: r.top + r.height / 2 + scrollY, w: el.offsetWidth }; };
+    const medir = () => {
+      limpiar();
+      if (!escritorio.matches || quieto.matches) { m = null; return; }
+      caja.classList.add("viaje");
+      const a = centro(origen), b = centro(destino);
+      m = { a, b, fin: Math.max(1, b.y - innerHeight * 0.5) };
+      pintar();
+    };
+    const suave = (t) => t * t * (3 - 2 * t);
     const pintar = () => {
-      let sigue = false;
-      const escala = window.innerWidth < 861 ? 0.5 : 1;
-      fonos.forEach((el, i) => {
-        const meta = objetivo(el);
-        const s = estado[i];
-        s.p = s.p === null ? meta : s.p + (meta - s.p) * 0.12;
-        if (Math.abs(meta - s.p) > 0.001) sigue = true;
-        const giro = parseFloat(el.dataset.giro) * s.p * escala;
-        el.style.rotate = giro.toFixed(2) + "deg";
-        el.style.translate = "0 " + (s.p * 46 * escala).toFixed(1) + "px";
-      });
-      corriendo = sigue;
-      if (sigue) requestAnimationFrame(pintar);
+      pedido = false;
+      if (!m) return;
+      const t = Math.min(1, Math.max(0, scrollY / m.fin));
+      const e = suave(t);
+      const dx = (m.b.x - m.a.x) * e, dy = (m.b.y - m.a.y) * e;
+      const giro = GIRO_A + (GIRO_B - GIRO_A) * e;
+      const esc = 1 + (m.b.w / m.a.w - 1) * e;
+      const cambio = suave(Math.min(1, Math.max(0, (t - 0.1) / 0.22)));
+      origen.style.translate = dx.toFixed(1) + "px " + dy.toFixed(1) + "px";
+      origen.style.rotate = (giro - GIRO_A).toFixed(2) + "deg";
+      origen.style.scale = esc.toFixed(4);
+      origen.style.opacity = cambio >= 1 ? "0" : "1";
+      destino.style.translate = (dx - (m.b.x - m.a.x)).toFixed(1) + "px " + (dy - (m.b.y - m.a.y)).toFixed(1) + "px";
+      destino.style.rotate = (giro - GIRO_B).toFixed(2) + "deg";
+      destino.style.scale = (esc * m.a.w / m.b.w).toFixed(4);
+      destino.style.opacity = cambio.toFixed(3);
+      caja.classList.toggle("llego", t > 0.6);
     };
-    const arrancar = () => { if (!corriendo) { corriendo = true; requestAnimationFrame(pintar); } };
-    window.addEventListener("scroll", arrancar, { passive: true });
-    window.addEventListener("resize", arrancar);
-    arrancar();
+    const pedir = () => { if (!pedido) { pedido = true; requestAnimationFrame(pintar); } };
+    addEventListener("scroll", pedir, { passive: true });
+    addEventListener("resize", () => requestAnimationFrame(medir));
+    escritorio.addEventListener("change", medir);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(medir);
+    addEventListener("load", medir);
+    medir();
   }
 }
