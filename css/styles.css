@@ -401,3 +401,17 @@ a:hover { color: var(--tinta); }
   .pie__redes { justify-content: center; }
   .pie__copy { order: 3; }
 }
+
+/* En escritorio el celular del hero y el del problema son el mismo equipo: solo cambia la pantalla */
+@media (min-width: 861px) {
+  .problema__chat { max-width: 292px; }
+  .hero .telefono, .telefono--chico { width: 292px; max-width: 292px; padding: 10px; border-radius: 40px; box-shadow: 0 30px 60px -10px rgba(14, 21, 48, .45), 0 12px 24px rgba(14, 21, 48, .18); }
+  .hero .telefono .chat, .telefono--chico .chat { height: 560px; display: flex; flex-direction: column; border-radius: 30px; }
+  .hero .telefono .chat__cuerpo, .telefono--chico .chat__cuerpo { flex: 1; overflow: hidden; }
+  .telefono--chico .chat__estado { padding: 12px 22px 4px; font-size: 13px; }
+  .telefono--chico .chat__isla { width: 86px; height: 24px; }
+  .telefono--chico .chat__top { padding-top: 8px; }
+  .telefono--chico .chat__avatar { width: 34px; height: 34px; font-size: 13px; }
+  .telefono--chico .chat__top b { font-size: 15px; }
+  .telefono--chico .chat__top small { font-size: 12.5px; }
+}
