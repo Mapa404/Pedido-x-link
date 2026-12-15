@@ -59,7 +59,7 @@
         "provider": { "@id": "https://mapabianchi.online/#mapa" },
         "offers": [
           { "@type": "Offer", "name": "Sin precios", "price": "90", "priceCurrency": "USD", "description": "Pago único de instalación" },
-          { "@type": "Offer", "name": "Con precios", "price": "200", "priceCurrency": "USD", "description": "Pago único de instalación con 4 cambios de precios por año incluidos" },
+          { "@type": "Offer", "name": "Con precios", "price": "200", "priceCurrency": "USD", "description": "Instalación con 4 cambios de precios incluidos el primer año; desde el segundo año, USD 35 por año con 4 cambios de precios" },
           { "@type": "Offer", "name": "Con panel", "description": "A cotizar: panel para marcar productos agotados y estadísticas de pedidos" }
         ]
       },
@@ -134,7 +134,7 @@
             <a class="enlace" href="#planes"><span data-i18n="hero.planes">Ver planes</span> <span aria-hidden="true">→</span></a>
           </div>
           <ul class="sellos">
-            <li data-i18n="hero.s1">Pago único · 0% comisiones</li>
+            <li data-i18n="hero.s1">Sin abono mensual · 0% comisiones</li>
             <li data-i18n="hero.s2">Tu link listo en 48 horas</li>
             <li data-i18n="hero.s3">Sin bajar ninguna app</li>
           </ul>
@@ -275,7 +275,7 @@
     <section id="planes" class="sec planes-sec" aria-labelledby="t-planes">
       <div class="wrap">
         <h2 id="t-planes" class="h2 revelar" data-i18n="planes.titulo">Planes</h2>
-        <p class="bajada revelar" data-i18n="planes.bajada">Pago único de instalación. Sin comisiones por pedido.</p>
+        <p class="bajada revelar" data-i18n="planes.bajada">Sin abono mensual ni comisiones por pedido.</p>
         <p class="moneda revelar" id="moneda" hidden data-i18n="moneda.ars">Precios en pesos argentinos.</p>
         <div class="planes planes--dos">
           <article class="plan plan--destacado revelar" style="--i:0" aria-labelledby="t-plan1">
@@ -298,7 +298,7 @@
             <h3 id="t-plan2" data-i18n="plan2.t">Con precios</h3>
             <p class="plan__desc" data-i18n="plan2.d">El cliente ve los precios y el total antes de enviar.</p>
             <p class="plan__precio"><small data-i18n="desde">Desde</small> <strong class="monto" data-ars="$200.000">USD 200</strong></p>
-            <p class="plan__nota" data-i18n="plan2.nota">Pago único · 4 cambios de precios por año incluidos</p>
+            <p class="plan__nota" data-i18n-html="plan2.nota">Primer año con 4 cambios de precios incluidos. Después, <span class="monto" data-ars="$35.000">USD 35</span> por año con 4 cambios.</p>
             <ul>
               <li data-i18n="plan2.1">Todo lo del plan anterior</li>
               <li data-i18n="plan2.2">Precios y total estimado en la web</li>
@@ -320,7 +320,7 @@
         <details class="revelar"><summary><span data-i18n="faq.1.q">¿Sirve para mi rubro?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.1.a">Sirve para cualquier local que tome pedidos de comida: la carta se arma con tus productos y con las opciones que tu cliente tiene que elegir.</p></details>
         <details class="revelar"><summary><span data-i18n="faq.2.q">¿Necesito WhatsApp Business?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.2.a">Funciona con cualquier WhatsApp. Con WhatsApp Business podés configurar el mensaje automático de bienvenida con el link a tu carta, y te dejo el texto listo.</p></details>
         <details class="revelar"><summary><span data-i18n="faq.3.q">¿Cobran comisión por pedido?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.3.a">No. Pagás la instalación una vez y, si elegís el plan con precios, un monto chico cada vez que cambiás los precios. El servidor lo ponés vos; si no tenés uno, se cotiza aparte.</p></details>
-        <details class="revelar"><summary><span data-i18n="faq.4.q">¿Qué pasa si cambio la carta?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.4.a">Con el plan con precios tenés 4 cambios de precios por año incluidos: mandás tu lista como la tengas por WhatsApp y en 48 horas hábiles está online. Los cambios extra, los platos nuevos o los cambios de estructura se cotizan aparte.</p></details>
+        <details class="revelar"><summary><span data-i18n="faq.4.q">¿Qué pasa si cambio la carta?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n-html="faq.4.a">Con el plan con precios, el primer año incluye 4 cambios de precios: mandás tu lista como la tengas por WhatsApp y en 48 horas hábiles está online. Desde el segundo año, el mantenimiento es de <span class="monto" data-ars="$35.000">USD 35</span> por año e incluye 4 cambios. Si no lo renovás, tu web sigue funcionando con los últimos precios. Los cambios extra, los platos nuevos o los cambios de estructura se cotizan aparte.</p></details>
         <details class="revelar"><summary><span data-i18n="faq.5.q">¿Dónde queda publicada?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.5.a">En tu servidor, con tu dominio o un subdominio, por ejemplo tulocal.com.ar/pedidos. Si no tenés servidor, te ayudo a crear uno o se cotiza aparte.</p></details>
         <details class="revelar"><summary><span data-i18n="faq.6.q">¿Cuánto tarda en estar lista?</span><span class="faq__mas" aria-hidden="true">+</span></summary><p data-i18n="faq.6.a">Depende del tamaño de tu carta. Te paso el plazo junto con el presupuesto.</p></details>
       </div>
