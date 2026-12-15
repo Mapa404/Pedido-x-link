@@ -190,7 +190,7 @@ window.TEXTOS = {
     "faq.3.q": "Is there a commission per order?",
     "faq.3.a": "No. You pay for setup once and, if you choose the plan with prices, a small fee each time you change your prices. You provide the hosting; if you don't have any, it's quoted separately.",
     "faq.4.q": "What if I change my menu?",
-    "faq.4.a": "The plan with prices includes 4 price updates a year: send your list however you have it on WhatsApp and it goes live the same day. Extra updates, new dishes or structure changes are quoted separately.",
+    "faq.4.a": "The plan with prices includes 4 price updates a year: send your list however you have it on WhatsApp and it goes live within 2 business days. Extra updates, new dishes or structure changes are quoted separately.",
     "faq.5.q": "Where is it published?",
     "faq.5.a": "On your own server, with your domain or a subdomain, for example yourplace.com/orders. If you don't have a server, I'll help you set one up or it's quoted separately.",
     "faq.6.q": "How long does it take?",
